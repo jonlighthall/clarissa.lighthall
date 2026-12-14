@@ -79,3 +79,9 @@ Editorial note. The second age digit appears to be 3 but is poorly printed. A bi
 The [1818 conference minutes, New York appointments](https://miumcarchives.org/files/original/cd1ee58803ebd8b401f21977b442ae05a2e73e56.pdf#page=16) list Samuel Eighmy on the Montgomery circuit and Samuel Draper as presiding elder of the Ashgrove district. Compare pp. 24–26 of the autobiography. The appointment supports the reading “Eighmy” and the identification of the preacher. The marriage and the difference between “Mary” and “Maria” still need checking against a marriage record.
 
 For the stanza on p. 21 compare Charles Wesley, [“Away my unbelieving fear”](https://www.hymnary.org/text/away_my_unbelieving_fear) and [Select Hymns (1761)](https://divinity.duke.edu/sites/default/files/documents/24_Select_Hymns_%281761%29.pdf#page=141). The autobiography opens with the plural “fears”.
+
+## Hymns in the Newstead account
+
+- Page 47 matches the first stanza of Charles Wesley’s [“And must I be to judgment brought”](https://www.hymnary.org/text/and_must_i_be_to_judgment_brought). The notes identify *Hymns for Children* (1763), no. 33.
+- Page 50 gives the opening two lines of [*Select Hymns* (1765), p. 56, hymn LXVI](https://divinity.duke.edu/sites/default/files/documents/26_Select_Hymns_%281765%29.pdf#page=65). The Duke edition traces it to *Hymns and Sacred Poems* (1749), vol. 2, p. 75. Clarissa’s statement concerns her own recollection.
+- Page 56 selects lines from [“How happy is the pilgrim’s lot”](https://www.hymnary.org/text/how_happy_is_the_pilgrims_lot), no. 51 in the Wesley collection of 1747. The attribution varies between John and Charles Wesley. Compare the six-line stanzas there with the final seven lines grouped here.
