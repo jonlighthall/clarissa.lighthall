@@ -11,11 +11,14 @@ This list does not certify the rest of a page as checked.
 | 46 | “day-star in the est” appears to lack the a of east. | Check a better impression. |
 | 49 | “shall outer into the joys” may have damaged type for enter. | Compare an independent copy. |
 | 53 | “homisphere” appears to have an o. | Check against a better image. |
-| 56–79, 83–89, 92–107 | Available for transcription. | Resume after the missing opening. At p. 83 resume with “market-place?” Remove the second temporary notice and reset when the intervening pages are accounted for. |
+| 59–60 | The news of her eldest sister’s death apparently reached her in November 1835. The note on p. 8 gives 1834. | Verify Harriet’s death independently. |
+| 63 | Ages seven and nine on departure and a stay of two and a half years. | Check against pp. 39, 51, 81 and family records. See research/lighthall.md. |
+| 70 | “they desired him to join the temperance society” is severely faded. | Check the verb and article against a new scan. |
+| 71–79, 83–89, 92–107 | Available for transcription. | Continue after “he must not” on p. 70. At p. 83 resume with “market-place?” Remove the second temporary notice and reset when the intervening pages are accounted for. |
 | 54–55 | Loan PDF sheets 29 and 30 show 52–53 and 56–57. | Request both printed pages from Yale. |
 | 90–91 | Loan PDF sheets 46 and 47 show 88–89 and 92–93. Page 89 is also in the JPEG set. | Request 90–91 from Yale. |
 
-Pages 13–53 and 80–82 have a first transcription against the images. Independent proofreading remains open. Check the clipping's age and Wilson initials against an unmarked copy if one becomes available.
+Pages 13–53, 56–70 and 80–82 have a first transcription against the images. Independent proofreading remains open. Check the clipping's age and Wilson initials against an unmarked copy if one becomes available.
 
 ## Resolved readings
 

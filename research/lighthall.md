@@ -30,6 +30,11 @@ Page | Words or detail | Implication to test
 48, 52 | “my espousal to Christ” and “O my Beloved Spouse” | Compare the devotional use on p. 26.
 50 | “When I left my things at Cameron, my writings were preserved and other things lost” | A reason to look for earlier writings. Survival at that point does not establish their survival today. She recalls her companion’s illness and change of heart through the language of Isaiah 1:18.
 51 | “an unconverted young man” who “was not rich or honorable, as some others that I might have had” | Her retrospective view of his circumstances at marriage. The parents opposing a match are Samson’s in Judges 14. Avoid assigning that detail to the Lighthalls. The date January–February 1831 applies to Clarissa’s revelation.
+58 | “my two little boys” | Both still living when she turned from weaving to tailoring.
+59–60 | “J. P., my brother-in-law” and “my dear eldest sister, his wife” | Likely Joseph Perkins and Harriet Draper (no. 1324). News of the death reached her about November 20, 1835, a week after her child died. The existing note on p. 8 gives 1834, so check both years for Harriet’s death. The encounter at Fonda’s Bush was a dream.
+63 | “October 23d, 1832” and “one was seven years of age, the other nine” | Completed ages give October 24, 1824 to October 23, 1825 for the younger boy and October 24, 1822 to October 23, 1823 for the older. If counting years begun, shift both ranges a year later. This alternative fits February 1826 for the younger boy (p. 81) and allows 1824 for the elder. Compare the one-year discrepancy in Clarissa’s own age on p. 51. Neither boy is named here.
+65 | “write a piece about the death of my companion” and “I never saw it printed” | Look for a notice in New York Methodist papers from late 1832 onward. She mentions her class leader. Whether he received a manuscript, sent it on or saw it published is unknown.
+66–70 | “my sister in Connecticut” and “my sister and husband” | Probably Laura Draper and Miniot Smith (no. 1328). These household references concern her sister’s marriage.
 80 | “I gave my youngest son to my youngest brother” | Her plan for the eldest son and eldest brother changed. This passage alone does not establish adoption or a permanent household.
 81–82 | “My dear little friend departed this life Nov. 13, 1835.” He would turn ten in February. | Implied birth February 1826. If this is the Cameron baby, the move was about June 1825, late enough for a possible pre-move July outing in 1822–24. Check New York Methodist burial and relief records. The date was a Friday as stated.
 
@@ -46,3 +51,8 @@ A [family-history inquiry dated January 1, 1999](https://www.geocities.ws/Heartl
 3. Methodist circuit and marriage records around Broadalbin and nearby towns for 1822. Check local court dockets for a plaintiff with surname P. and a Lighthall defendant in the Cameron period.
 
 A match on the initial alone is weak. Seek a record naming Clarissa or the children and an independent match to the date, farm, or family network. Keep contradictory evidence.
+
+
+## Newspaper lead from page 65
+
+Search the New York *Christian Advocate and Journal and Zion’s Herald* and its 1833 successor, *Christian Advocate and Journal*. The [University of Illinois catalogue](https://www.library.illinois.edu/hpnl/newspapers/results_full.php?bib_id=6319) records the title change. Start with the winter after Clarissa’s October 1832 departure (pp. 63–66). Also check notices around October 1826 separately. Search for Cameron, Bath, Steuben, the death date, and variant surname spellings. The catalogue establishes the titles only.
