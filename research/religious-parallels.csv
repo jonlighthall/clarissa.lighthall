@@ -6,12 +6,17 @@ page,phrase,kind,source,comment
 3,affliction cometh not forth from the dust,variant,Job 5:6,Compare the letter on p. 35
 3,anchor to the soul,variant,Hebrews 6:18–19,Includes the hope and veil imagery
 3,fountain of tears,quotation,Jeremiah 9:1,Long verbal match
+3,although affliction seems severe,hymn variant,"John Newton, Olney Hymns I.104, stanza 1",Through force him to repent. Compare p. 81
 4,be of good cheer,quotation,John 16:33,Closing clause
 4,your Father's good pleasure,quotation,Luke 12:32,Gift of the kingdom
+5,Christ is the door,composite,"John 10:1, 9",Compare p. 106
+5,to flee from the wrath to come,quotation,Matthew 3:7 and Luke 3:7,Shared wording
 6,nurture and admonition,quotation,Ephesians 6:4,Parental duty
 6,being often reproved,quotation,Proverbs 29:1,Compare p. 33
 7,worm dieth not,quotation,Mark 9:44 and 9:46 and 9:48,Repeated in KJV
 7,Whatsoever thy hand findeth,quotation,Ecclesiastes 9:10,Existing note
+8,Glory to God in the highest,quotation,Luke 2:14,
+8,to flee from the wrath to come,quotation,Matthew 3:7 and Luke 3:7,Compare p. 5
 9,filth and offscouring,variant,1 Corinthians 4:13,Existing note also cites an 1835 Methodist memoir to check
 10,bread of eternal life,allusion,John 6:22–59,Existing note
 11,in no case enter,quotation,Matthew 5:20,Kingdom of heaven
@@ -118,7 +123,7 @@ page,phrase,kind,source,comment
 30,Whose sorrow,variant,Lamentations 1:12,Attributed to Jeremiah
 30,heavier than the sand of the sea,variant,Job 6:2–3,Attribution explicit
 30,once enlightened,composite,Hebrews 6:4–6 and 10:26,No sacrifice follows the open shame clause
-30,Ah! woe is me,unidentified hymn,Unresolved,Five lines printed
+30,Ah! woe is me,hymn variant,"Mourner’s Lamentation, stanza 2",Five lines correspond to parts of an eight-line stanza. See sources.md
 31,aching void,hymn variant,William Cowper — O for a closer walk with God stanza 3,https://hymnary.org/hymn/CPAM2000/532
 31,Esau,composite,Genesis 25:29–34 and Hebrews 12:16–17,Birthright and tears
 31,thing that I feared,variant,Job 3:25,Explicit attribution
@@ -160,7 +165,7 @@ page,phrase,kind,source,comment
 39,Have pity,variant,Job 19:21–24,Printing and engraving follow
 39,reptile on a bed of embers,hymn variant,The Pilgrim's Song (1814) hymn XI stanza 5,Compare pp. 34–35
 39,weaver's shuttle,allusion,Job 7:6,Fleeting time
-39,Youth is the time,unidentified hymn,Unresolved,Check whether the two couplets have separate sources
+39,Youth is the time,hymn variant,"Isaac Watts, Life the day of grace and hope, I.88, stanza 1",Youth replaces Life and But replaces And. Compare p. 107
 39,first seek,paraphrase,Matthew 6:33,Kingdom of Heaven
 40,Law's Serious Call,named work,William Law — A Serious Call to a Devout and Holy Life,Abbreviated title
 40,work together for good,variant,Romans 8:28,Love the Lord
@@ -173,7 +178,7 @@ page,phrase,kind,source,comment
 40,redeem the time,variant,Ephesians 5:16,Compare John 9:4 for the following night
 40,As the tree falleth,paraphrase,Ecclesiastes 11:3,Compare Ecclesiastes 9:10 in next sentence
 40,Sell all thou hast,paraphrase,Matthew 19:21–22 and Luke 18:22–23,Young man
-40,There is a Heaven,unidentified hymn,Unresolved,Compare p. 5
+40,There is a Heaven,verse parallel,"Life of Rev. John Wesley Childs, p. 40",The same lines are quoted there. Original author uncertain
 41,no man can see the Lord,variant,Hebrews 12:14,Holiness
 41,Hervey's Meditations,named work,James Hervey — Meditations and Contemplations,Tombs and starry heavens
 41,eight souls,allusion,1 Peter 3:20,Ark
@@ -388,7 +393,7 @@ page,phrase,kind,source,comment
 80,Hagar,paraphrase,Genesis 21:17–18,Great nation
 81,return unto the Lord,variant,Hosea 6:1–2,Printed reference reads 12 verse
 81,The Lord gave,variant,Job 1:21,Job expressly named
-81,Although affliction seems severe,unidentified verse,Unresolved,Compare longer passage on p. 3
+81,Although affliction seems severe,hymn variant,"John Newton, Olney Hymns I.104, stanza 1",Compare the longer passage on p. 3
 81,child of grief,variant,Isaiah 53:3,Compare p. 82
 81,David lost his infant child,paraphrase,2 Samuel 12:23,Direction reversed
 81,Absalom,variant,2 Samuel 18:33,David mourning
@@ -424,7 +429,7 @@ page,phrase,kind,source,comment
 84,Mrs. Fletcher's life,named work,"Possibly Henry Moore, The Life of Mrs. Mary Fletcher",The title is descriptive and the edition uncertain
 85,Hearken ye sprightly,hymn variant,"The Pilgrim's Song (1814), hymn XI",See p. 34. The note before the hymn does not name the author.
 85,Twenty-five years I've spent,hymn,"Sick Bed Reflection, stanza 8",Compare p. 34
-85,The Beautiful Valley,named hymn,Unresolved,Second poem
+85,The Beautiful Valley,named hymn,Low down in this beautiful valley,Hymnary indexes the opening in 1842. Author uncertain.
 86,owed no man any thing but love,variant,Romans 13:8,
 86,avenge His elect,variant,Luke 18:7,
 86,It must needs be that offences come,variant,Matthew 18:7,
@@ -463,7 +468,7 @@ page,phrase,kind,source,comment
 92,king of terrors,allusion,Job 18:14,
 92,judge the world by that man,variant,Acts 17:31,
 92,O death where is thy sting,composite,"1 Corinthians 15:55, 57 and 1 Timothy 6:12",
-92,My suffering time will soon be o'er,verse,Unresolved,
+92,My suffering time will soon be o'er,hymn variant,"Juvenile Piety (1853), p. 60, stanza 5",Compare the other first-person version on p. 69 and the change to his on p. 81
 92,For your sakes God sent me here,paraphrase,Genesis 45:5–8,
 92,Fear not little flock,quotation,Luke 12:32,
 93,Unto you O men I call,quotation,Proverbs 8:4,
@@ -508,3 +513,174 @@ page,phrase,kind,source,comment
 95,I am not my own,composite,1 Corinthians 6:19–20 and 1 Peter 1:18–19,
 95,the Comforter the Holy Ghost,composite,John 16:7 and 14:26,
 95,Great is the mystery of godliness,quotation,1 Timothy 3:16,
+96,Christ was thirty years of age,paraphrase,Luke 3:23,KJV qualifies the age with about
+96,Moses was forty years of age,allusion,Acts 7:23–30,Distinguish the visit from the later call
+96,Saul did when he was persecuting the church,paraphrase,Acts 9:1–5,
+96,just men made perfect,quotation,Hebrews 12:23,
+96,standing on the sea of glass,variant,Revelation 15:2,
+96,How careful then ought I to live,hymn variant,"Charles Wesley, And must I be to judgment brought, stanza 3",Stanza 1 on p. 47
+96,unspotted from the world,variant,James 1:27,
+96,I should become a castaway,variant,1 Corinthians 9:27,
+96,take heed lest he fall,variant,1 Corinthians 10:12,
+96,set to my seal,variant,John 3:33,
+96,The wrath of man shall praise,variant,Psalm 76:10,Twice as a maxim and again as a sermon text
+96,God overthrew him,paraphrase,Exodus 14:27–15:1,
+96,offences come,variant,Matthew 18:7,
+96,Be ye sober and watch unto prayer,quotation,1 Peter 4:7,
+96,the path of the just,variant,Proverbs 4:18,
+96,everlasting remembrance,variant,Psalm 112:6,
+96,bold as a lion,variant,Proverbs 28:1,
+96,shod with the preparation,variant,Ephesians 6:15,
+96,a meek and quiet spirit,variant,1 Peter 3:4,
+96,ask for the old paths,variant,Jeremiah 6:16,
+97,an account of our stewardship,variant,Luke 16:1–2,
+97,under the mighty hand of God,variant,1 Peter 5:6,
+97,adorn the doctrine,variant,Titus 2:10,
+97,the highest seats,paraphrase,Luke 14:7–11,
+97,one jot or tittle,variant,Matthew 5:18,
+97,third chapter of Isaiah,explicit reference,Isaiah 3:16–24,
+97,filth and offscouring,variant,1 Corinthians 4:13,
+97,names cast out as evil,variant,Luke 6:22,
+97,neither purse nor scrip,variant,"Luke 10:4, 7",
+97,lay up treasure in heaven,variant,Matthew 6:19–21,
+97,Doubting Castle,allusion,"John Bunyan, The Pilgrim's Progress, part I",Christian and Hopeful
+97,no weapon formed against them prosper,variant,Isaiah 54:17,
+98,the Marys,allusion,Matthew 28:1–10,Women announcing the resurrection
+98,a wheel within a wheel,variant,Ezekiel 1:16,
+98,power of godliness,variant,2 Timothy 3:5,
+98,the fishermen coming from their nets,allusion,Matthew 4:18–22,
+98,as men of authority,variant,Matthew 7:29,
+98,prayed without ceasing,variant,1 Thessalonians 5:17–18,
+98,effectual fervent prayer,variant,James 5:16,
+98,the prayers of the saints,allusion,Revelation 5:8 and 8:3–4,
+98,turn over the money changers,variant,Matthew 21:12,
+98,Survey the fields,composite,John 4:35 and Matthew 9:37–38 and 20:1,
+98,sheep having no shepherd,variant,Matthew 9:36,
+98,rend the heavens,variant,Isaiah 64:1,
+98,the green pastures,variant,Psalm 23:2,Compare p. 103
+98,arm of flesh,variant,"Jeremiah 17:5, 7",
+98,waste howling wilderness,variant,Deuteronomy 32:10,
+98,Come ye weary,composite,Matthew 11:28–30 and Psalm 55:22,
+98,take up his cross daily,variant,Luke 9:23,
+99,long prayers,allusion,Matthew 23:14,Begins p. 98 with pretence
+99,love of the Father,variant,1 John 2:15,
+99,serve God and Mammon,composite,Matthew 6:24 and 1 Kings 18:21,
+99,written by inspiration,variant,2 Timothy 3:16,
+99,My flesh shall slumber in the ground,hymn variant,"Isaac Watts, What sinners value I resign, stanza 4",
+99,as it was said of Abel,variant,Hebrews 11:4,
+99,a great gulf,allusion,Luke 16:26,
+99,as clear as crystal,allusion,Revelation 22:1,
+99,hungry thirsty souls after righteousness,variant,Matthew 5:6,
+99,troubled waters,allusion,"John 5:4, 7",
+99,Apollyon,allusion,Revelation 9:11,
+99,when he afflicted Job,allusion,Job 1:12 and 2:6,
+100,Miserable comforters are ye all,quotation,Job 16:2,
+100,thy billows and waves,variant,Psalm 42:7 and Jonah 2:3,
+100,Though ye have lien among the pots,quotation,Psalm 68:13,
+100,joy unspeakable and full of glory,variant,1 Peter 1:8,
+100,Blessed are your eyes,variant,Matthew 13:16–17,
+100,wiser than all my teachers,variant,Psalm 119:98–99,
+100,Like Lazarus,allusion,Luke 16:20–21,
+100,you lend to the Lord,paraphrase,Proverbs 19:17,
+100,As you measure to others,variant,Matthew 7:2,
+100,hear the cry of the poor,variant,Proverbs 21:13,
+100,Do good to your enemies,composite,Luke 6:27 and Romans 12:20,
+100,her basket and her store,variant,Deuteronomy 28:5,
+101,the Spirit of Christ,variant,Romans 8:9,
+101,a name to live,composite,Revelation 3:1 and Ephesians 2:1,
+101,break off their sins,variant,Daniel 4:27,
+101,vengeance is mine,variant,Romans 12:19,
+101,old Jezebel,allusion,2 Kings 9:30–37,
+101,durable riches,variant,Proverbs 8:18,
+101,Covetousness which is idolatry,quotation,Colossians 3:5,
+101,his glory to another,variant,Isaiah 42:8,
+101,help of the Lord against the mighty,variant,Judges 5:23,
+101,his weapons are not carnal,variant,2 Corinthians 10:4,
+101,fight the good fight of faith,variant,1 Timothy 6:12,
+101,finish his course with joy,variant,Acts 20:24,
+101,the blood of the Lamb and the word,variant,Revelation 12:11,
+101,I am sick,composite,Isaiah 33:24 and Revelation 21:23,Followed by the Lamb as light
+101,no balm in Gilead,variant,Jeremiah 8:22,
+101,Come in this moment at His call,hymn variant,"Charles Wesley, Come sinners to the Gospel feast",Final couplet
+102,eateth my people's sins as bread,possible composite,Hosea 4:8 and Psalm 14:4,
+102,touching the hem,allusion,Matthew 9:20–22,
+102,like Felix almost persuaded,composite,Acts 24:25 and 26:28,Agrippa says almost persuaded. Compare p. 68
+102,makes up His jewels,variant,Malachi 3:17,
+102,ashamed of me,variant,Luke 9:26,
+102,broken cisterns,variant,Jeremiah 2:13,
+102,pearl of great price,variant,Matthew 13:46,
+102,Depart ye cursed,variant,Matthew 25:41,
+102,Jesus can make a dying bed,hymn variant,"Isaac Watts, Church Hymn Book (1816), CCXII, stanza 4",
+102,My Spirit shall not always strive,variant,Genesis 6:3,
+102,I will laugh at your calamity,variant,Proverbs 1:25–26,
+102,open the door of our heart,allusion,Revelation 3:20,Compare pp. 106–107
+103,a well of water in us,variant,John 4:14,
+103,The Lord is my shepherd,variant,Psalm 23:1–6,Entire psalm
+103,called her blessed,variant,Proverbs 31:28,
+103,God is love,variant,1 John 4:16,
+103,Love worketh no ill,variant,Romans 13:10,
+103,charity which covereth,variant,1 Peter 4:8,
+103,God will not be mocked,variant,Galatians 6:7,
+103,Cain was the first,allusion,Genesis 4:8,
+103,all the proud shall be burnt up,variant,Malachi 4:1,
+103,Pride goeth before destruction,variant,Proverbs 16:18,
+103,the proud afar off,variant,Psalm 138:6,
+103,the meek shall inherit the earth,variant,Matthew 5:5 and Psalm 37:11,
+103,gives grace to the humble,variant,James 4:6,
+103,fiery serpents,allusion,Deuteronomy 8:15,
+104,the stones will cry out,variant,Luke 19:39–40,
+104,hid these things from the wise,variant,Matthew 11:25,
+104,I will not have this man,variant,Luke 19:14,
+104,saying Peace peace,variant,Jeremiah 6:14,
+104,ranged the alluring scenes of pleasure,hymn variant,"Mission, The Southern Harmony",Lines reversed. Pleasure replaces vice
+104,besom of destruction,variant,Isaiah 14:23,
+104,the harvest is ended,variant,Jeremiah 8:20,Compare p. 84
+104,my five brethren,paraphrase,Luke 16:24–31,The rich man speaks
+104,a consuming fire,variant,Hebrews 12:29,
+104,now is the accepted time,variant,2 Corinthians 6:2,
+104,where the worm dieth not,composite,Mark 9:44 and Revelation 14:11,
+104,look on Him whom they have pierced,composite,John 19:37 and Revelation 1:7,
+104,Do not this abominable thing,variant,Jeremiah 44:4,
+105,rocks and mountains,variant,Revelation 6:16–17,
+105,great white throne,variant,Revelation 20:11,
+105,washed their robes,variant,Revelation 7:14,
+105,with Abraham Isaac and Jacob,variant,Matthew 8:11,
+105,Song of Moses and the Lamb,variant,Revelation 15:3,
+105,the Alpha and the Omega,variant,"Revelation 22:13, 11",
+105,spot or wrinkle,variant,Ephesians 5:27,
+105,lamps trimmed,allusion,Matthew 25:7,
+105,diligent in business,variant,Romans 12:11,
+105,instant in season,variant,2 Timothy 4:2,
+105,always abounding,variant,1 Corinthians 15:58,
+105,looking unto Jesus,variant,Hebrews 12:1–2,
+105,We have fought the good fight,composite,2 Timothy 4:7–8 and 1 Peter 5:4,Plural first person
+105,Sure I must fight,hymn variant,"Isaac Watts, Am I a soldier of the cross, stanzas 4–6",Through The glory shall be thine
+105,When we've been there ten thousand years,hymn variant,"Traditional stanza also in Stowe, Uncle Tom's Cabin (1852)",Parallel only. As the sun here and like the sun there
+105,Give joy or grief,hymn variant,"Select Hymns (1761), LIX, stanza 4",Last four lines. Opening stanza on p. 93
+105,all that is within me,variant,Psalm 103:1,
+106,Remember now thy Creator,variant,Ecclesiastes 12:1,
+106,the pen of a ready writer,variant,Psalm 45:1,
+106,Cast thy bread,variant,Ecclesiastes 11:1,
+106,rejoice in thy youth,variant,Ecclesiastes 11:9,
+106,hung it on nothing,allusion,Job 26:7,
+106,tasted death for every one,variant,Hebrews 2:9,
+106,set life and death,variant,Deuteronomy 30:19,
+106,He that believeth and is baptized,variant,Mark 16:16,
+106,Jesus is the only door,composite,"John 10:1, 9",
+106,What doth it profit a man,variant,Mark 8:36–37,
+106,Let the unrighteous man forsake,variant,Isaiah 55:7,
+106,work out your soul's salvation,variant,Philippians 2:12–13,
+106,now is the accepted time,variant,2 Corinthians 6:2,
+106,Poor Altamont,allusion,"Edward Young, The Centaur Not Fabulous, letter III",Possible indirect source
+106,He has stood knocking,composite,Revelation 3:20 and Song of Solomon 5:2,Continues with dew on p. 107
+107,dew-drops of the night,allusion,Song of Solomon 5:2,Continues p. 106
+107,His Spirit shall not always strive,variant,Genesis 6:3,
+107,Kiss the Son,variant,Psalm 2:12,
+107,a more convenient season,variant,Acts 24:25,
+107,fly to the stronghold,variant,Zechariah 9:12,
+107,coffin grave and winding sheet,possible hymn,"The Watchman's Call, The Southern Harmony",Shared line. Direct source uncertain
+107,awake thou that sleepest,variant,Ephesians 5:14,
+107,lay hold on the hope,variant,Hebrews 6:18,
+107,no man take thy crown,variant,Revelation 3:11,
+107,Strait and narrow,paraphrase,Matthew 7:13–14,
+107,youth is the time to serve the Lord,hymn variant,"Isaac Watts, Life the day of grace and hope, I.88, stanza 1",Compare the longer version on p. 39

@@ -18,7 +18,33 @@ This list does not certify the rest of a page as checked.
 | 54–55 | Loan PDF sheets 29 and 30 show 52–53 and 56–57. The printed text breaks between “all for Christ, and” and “up all hopes”. | Request both printed pages from Yale. |
 | 90–91 | Loan PDF sheets 46 and 47 show 88–89 and 92–93. Page 89 is also in the JPEG set. | Request 90–91 from Yale. |
 
-Pages 13–53, 56–89 and 92–106 have a first transcription against the images. Independent proofreading remains open. Check the clipping's age and Wilson initials against an unmarked copy if one becomes available.
+Pages 13–53, 56–89 and 92–107 have a first transcription against the images. Independent proofreading remains open. Check the clipping's age and Wilson initials against an unmarked copy if one becomes available.
+
+## Coverage at the end of the first transcription
+
+The 107 printed positions include the title and a confirmed blank (pp. 1–2).
+The edition accounts for all 103 available positions, including 101 pages of
+text. Four gap notices stand in for the two missing openings. Pages 1–12
+predate this transcription pass.
+
+| At least one entry on the printed page | Pages | Of 107 | Of 103 available |
+| --- | ---: | ---: | ---: |
+| Transcription or confirmed blank | 103 | 96.3% | 100% |
+| Biblical reference | 100 | 93.5% | 97.1% |
+| Hymn or other literary parallel, including named works and tentative matches | 41 | 38.3% | 39.8% |
+| Historical person, relationship, date or place | 77 | 72.0% | 74.8% |
+
+The [register](research/religious-parallels.csv) has a biblical entry for
+each available text page except p. 85, which contains two hymns. Count each
+page once per category. Exclude unresolved sources and automatic concordance
+hits. Biblical references include the story of Susanna. The literary category
+includes works from earlier centuries. No percentage of all possible quotations
+or allusions can yet be assigned.
+
+The historical count is a manual inventory of relevant footnotes, including
+cautions about identification and dating. It excludes purely scriptural figures
+and bibliographic attributions. Pages counted are 3, 5–10, 12, 18, 22–26,
+28–48, 50–53, 57–60, 62–77, 79–82, 84–89, 93–98, 100 and 107.
 
 ## Resolved readings
 

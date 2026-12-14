@@ -41,6 +41,9 @@ Page | Words or detail | Implication to test
 81–82 | “My dear little friend departed this life Nov. 13, 1835.” He would turn ten in February. | Implied birth February 1826. If this is the Cameron baby, the move was about June 1825, late enough for a possible pre-move July outing in 1822–24. Check New York Methodist burial and relief records. The date was a Friday as stated.
 83–84 | “Mr. L.” and “two wealthy relatives” | The initial introduces a saying about Moses’ rod. No family relationship is given. The relatives accompanied her by boat when she went after her children. Compare the June 1835 journey in the account on p. 81.
 85 | “Twenty-five years I’ve spent without consid’ring” | The hymn’s speaker gives the number. Clarissa changes the pronouns on p. 34.
+100 | “thrice turned he his own sister out of doors” and “one cow, a pig and a little household furniture” | The first sister, the woman who died in the Poor House and the widow in the shop fire story occur in a series of examples. Their identities are uncertain. In the last story the widow keeps a cow, whereas on pp. 37 and 39 Clarissa describes a dispute with her mother-in-law over her only cow. Keep the accounts separate unless other evidence connects them.
+104 | “my five brethren” | The rich man in Luke 16:24–31 speaks here. Exclude these brothers from the family reconstruction.
+107 | “Clarissa Lighthall” | Her closing signature. No additional given name for her husband emerges in the surviving ending. Pages 54–55 and 90–91 are absent from the loan scan.
 
 ## The age of the dying man
 
