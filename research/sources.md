@@ -92,3 +92,11 @@ For the stanza on p. 21 compare Charles Wesley, [“Away my unbelieving fear”]
 ## The White Pilgrim
 
 On pp. 76–77 Clarissa describes hearing the White Pilgrim preach in New York City and subsequently hearing his funeral text. [*The Christian Annual* for 1900, biographical sketch of Joseph Thomas](https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Christian_annual_for_the_year_of_our_lord_.._%28IA_christianannualf1900dayt%29.pdf#page=4) records the distinctive white clothing and the same explanation of it. The sketch dates his last tour from autumn 1834 and quotes a monument giving April 9, 1835 for his death. The window for the New York sermon assumes it was part of that tour. The place of his death need not be the place where Clarissa heard a memorial sermon.
+
+## Reading and recollection on pp. 84–94
+
+- Page 84 may refer to Henry Moore’s [*The Life of Mrs. Mary Fletcher*](https://ndl.iitkgp.ac.in/ch_document/ia_loc/iarch_loc/lifeofmrsmaryfle00moor_0). Compare the reference to Wesley allowing Mrs. Fletcher to hold meetings on p. 87. Clarissa gives no edition.
+- Page 87 names three works read in the winter of 1840–41. Compare John Bunyan’s [*The Holy War*](https://johnbunyan.org/en/the-holy-war/), the [catalogue entry for Guyon](https://mediatheques.montpellier3m.fr/BIBNUMERIQUE/doc/CAMO/250586) and James Meikle’s [*Solitude Sweetened*](https://www.huntington.org/collections/lib-189341). Search both “Guion” (p. 87) and “Guyon” (p. 94). The life and the editions remain unidentified.
+- Page 89 repeats a line from Edward Young’s [*Night Thoughts*](https://www.gutenberg.org/ebooks/33156), Night I. The saying alone does not establish that she read the poem.
+- Page 93 divides the first stanza of Charles Wesley’s [“And let this feeble body fail”](https://www.hymnary.org/text/and_let_this_feeble_body_fail) into two groups of four lines. Her text begins “Then” and reads “lower vale”.
+- Page 94 attributes the orchard episode to Christian. In [Bunyan, *The Pilgrim’s Progress*, part II](https://johnbunyan.org/en/pilgrims-progress-part-2-christiana/), Mr. Skill treats Matthew, Christiana’s eldest son. The difference is evidence of how the printed memoir retells the story.

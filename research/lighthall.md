@@ -59,7 +59,9 @@ The parallel accounts for both the wording and the number. The hymn may have see
 
 The title-page genealogy identifies Lorenzo as Clarissa's son and the transcriber's third great-grandfather. The older surviving son fits the sequence on pp. 30, 32, 42 and 80–81. The younger child's death in 1835 distinguishes the two. The narrative does not identify Lorenzo by name at either birth. The title-page pedigree is editorial. Confirm the chain with independent records.
 
-A [family-history inquiry dated January 1, 1999](https://www.geocities.ws/Heartland/Flats/4865/Jan1999-1.html) proposes Lorenzo Dow Lighthall, born in Montgomery County in 1824. The date fits the estimate from p. 30. The post gives no primary source and could come from the same family research. Do not use the name of the preacher Lorenzo Dow as proof of the son's full name.
+A [family-history inquiry dated January 1, 1999](https://www.geocities.ws/Heartland/Flats/4865/Jan1999-1.html) proposes Lorenzo Dow Lighthall, born in Montgomery County in 1824. The date fits the estimate from p. 30. The post gives no primary source and could come from the same family research. The family proposes that the son was named after the preacher. Clarissa explicitly describes Lorenzo Dow as her model for preaching on p. 86. That gives the suggestion a basis in her reading of her own ministry. She calls the younger man simply Lorenzo on p. 42 and gives no naming story in either passage. A record of the son’s full name and evidence of the choice of names would answer different questions.
+
+The brother Ahimaaz in the dream of May 11, 1841 (p. 88) may also be sought as Ahimaz (p. 44) or Aheimas E. (Draper no. 1329). The sister-in-law converted through Mr. Moffat on p. 89 is unnamed and her side of the family is uncertain. On p. 93 the Presbyterian husband is another woman’s. Page 94 dates Clarissa’s fortieth birthday to October 24, 1841, consistent with p. 5. These are two statements in one source.
 
 ## Record searches in priority order
 
