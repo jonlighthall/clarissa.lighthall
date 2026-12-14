@@ -15,7 +15,7 @@ Page | Words or detail | Implication to test
 32 | “town of Cameron, in Steuben county” and “he thanked Lighthall” | Household on a high hill by a traveled road. About four miles from “Canesteo river,” twelve from the Pennsylvania line and seven from Bath. Map these as approximate constraints. Nearby Mr. Fife reportedly died in a tree accident.
 32–33 | “About eight months after we arrived there ... another son” and “I took one child in my arms and led the other” | Third reported son. Two children present. No assignment of Lorenzo to a particular birth yet.
 33 | “Mr. P.” and “he sued my companion” | Look for a debt judgment against Lighthall before October 1826. Venue uncertain. The account mentions travel and costs.
-33–34 | “Mr. Foster” recommends “Dr. Henry” of Bath. “Twenty-five years he had spent” | Birth about 1800–01 only if this is his age. Keep a wider range. Six weeks before death places onset on Saturday, September 2, 1826.
+33–34 | “Mr. Foster” recommends “Dr. Henry” of Bath. “Twenty-five years he had spent” | The number comes from the hymn on p. 85. Do not restrict searches to a birth about 1800–01. Six weeks before death places onset on Saturday, September 2, 1826.
 35 | “He said, Lighthall, you will live” and “His two sisters came” | Look for two sisters as well as the brother. The physician is addressing the patient.
 35 | “At 3 o'clock in the afternoon of Saturday, October 14th, 1826, he departed this life” and “We were married in 1822.” | Strongest dates. Neither a marriage venue nor a cemetery name is given here.
 35–36 | “his relatives ... about thirty miles to the town of Jerusalem” then “my father-in-law's” | Investigate Jerusalem, Yates County, New York as a candidate household location. Also mentions mother-in-law and sisters-in-law. Esquire Mason wrote for Clarissa.
@@ -39,6 +39,21 @@ Page | Words or detail | Implication to test
 79–80 | “three groans I heard before God took my dear companion from me” | Compare the logging bee on p. 33. The second set of groans concerns her cousin killed by a falling tree, not her husband. No basis here for equating the cousin with Mr. Fife (p. 32).
 80 | “I gave my youngest son to my youngest brother” | Her plan for the eldest son and eldest brother changed. This passage alone does not establish adoption or a permanent household.
 81–82 | “My dear little friend departed this life Nov. 13, 1835.” He would turn ten in February. | Implied birth February 1826. If this is the Cameron baby, the move was about June 1825, late enough for a possible pre-move July outing in 1822–24. Check New York Methodist burial and relief records. The date was a Friday as stated.
+83–84 | “Mr. L.” and “two wealthy relatives” | The initial introduces a saying about Moses’ rod. No family relationship is given. The relatives accompanied her by boat when she went after her children. Compare the June 1835 journey in the account on p. 81.
+85 | “Twenty-five years I’ve spent without consid’ring” | The hymn’s speaker gives the number. Clarissa changes the pronouns on p. 34.
+
+## The age of the dying man
+
+On p. 34 Clarissa names the hymn before describing her husband. In the text printed on p. 85 the following phrases occur in consecutive stanzas, in the same order as on p. 34.
+
+| Page 85, Sick Bed Reflection | Page 34, account of Lighthall |
+| --- | --- |
+| “Wonders on wonders to my view now opened” | “Wonders on wonders now opened to his view.” |
+| “Twenty-five years I’ve spent without consid’ring / Man is a mortal” | “Twenty-five years he had spent without considering that man was mortal.” |
+| “Oft have I listened while deathbells were tolling” | “Oft he had heard the death bells tolling” |
+| “Saw the graves open” | “saw the graves opening” |
+
+The parallel accounts for both the wording and the number. The hymn may have seemed especially apt to Clarissa, but a birth year calculated from this passage risks excluding the right person. Retain the description “young man” on p. 51 and seek independent age evidence.
 
 ## Lorenzo and the younger child
 
