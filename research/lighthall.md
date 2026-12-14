@@ -1,0 +1,40 @@
+# Identifying Clarissa's first husband
+
+**Working identification: S. Lighthall.** The initial comes from [Draper, no. 1326](sources.md#the-drapers-in-america). Clarissa herself gives the surname twice in the marriage narrative. No verified given name yet. The [death notice](sources.md#newspaper-death-notice) distinguishes a later marriage to Wilson. No tree dates or identifications have been imported.
+
+## Evidence from the 1854 printing
+
+Page | Words or detail | Implication to test
+--- | --- | ---
+29 | “she that was once Clarissa Draper” and “my friend Sally Clark” | Look for adjacent Methodist membership or disciplinary entries for the two women. “S. C.” on p. 30 is a possible match.
+30 | “My babe was stillborn” and “In about a year ... another son” | Two births before the move. No given names here.
+31 | “My companion and his brother” and “my sister-in-law” at the Fourth of July outing | At least one brother. The text leaves the sister-in-law's precise relationship open. Ballston Springs and Fonda's Bush are outing destinations.
+31 | “went into the lumber business” and “bought a farm for twenty shillings per acre” | Look for both commercial debt and a farm transaction. The child's weight at nine months need not give his age on moving day.
+32 | “town of Cameron, in Steuben county” and “he thanked Lighthall” | Household on a high hill by a traveled road. About four miles from “Canesteo river,” twelve from the Pennsylvania line and seven from Bath. Map these as approximate constraints. Nearby Mr. Fife reportedly died in a tree accident.
+32–33 | “About eight months after we arrived there ... another son” and “I took one child in my arms and led the other” | Third reported son. Two children present. No assignment of Lorenzo to a particular birth yet.
+33 | “Mr. P.” and “he sued my companion” | Look for a debt judgment against Lighthall before October 1826. Venue uncertain. The account mentions travel and costs.
+33–34 | “Mr. Foster” recommends “Dr. Henry” of Bath. “Twenty-five years he had spent” | Birth about 1800–01 only if this is his age. Keep a wider range. Six weeks before death places onset on Saturday, September 2, 1826.
+35 | “He said, Lighthall, you will live” and “His two sisters came” | Look for two sisters as well as the brother. The physician is addressing the patient.
+35 | “At 3 o'clock in the afternoon of Saturday, October 14th, 1826, he departed this life” and “We were married in 1822.” | Strongest dates. Neither a marriage venue nor a cemetery name is given here.
+35–36 | “his relatives ... about thirty miles to the town of Jerusalem” then “my father-in-law's” | Investigate Jerusalem, Yates County, New York as a candidate household location. Also mentions mother-in-law and sisters-in-law. Esquire Mason wrote for Clarissa.
+37 | “He sold the improvement of my land” | Clarissa's father acted at Cameron following the death. Search for Gideon Draper as well as Lighthall. Sale of improvements may have left a different record from a deed to the land itself.
+37–38 | Christmas dispute, return via Cameron, “I saw our creditors” | Likely winter 1826–27. Look for estate claims and guardianship of minor children.
+39 | “Her little boy, William, opened it and let me in” | The antecedent is Clarissa's mother-in-law. Look for William in her household in winter 1826–27. A younger brother of the deceased is possible. No surname or age given. He need not be the brother at Ballston Springs.
+39–40 | “arrived in June, 1829” in Newstead and “youth in Broadalbin” | The journey was eight days. The later recollection of William concerns the earlier stay with the in-laws. Broadalbin is a community linked to the death in her account.
+42 | “My brother often wrote, if Lorenzo would come there, he would make him a doctor.” | Probably Hiram Draper of New York City (p. 38 and Draper no. 1327). This links Lorenzo to the family but supplies no surname or explicit relationship in that sentence.
+80 | “I gave my youngest son to my youngest brother” | Her plan for the eldest son and eldest brother changed. This passage alone does not establish adoption or a permanent household.
+81–82 | “My dear little friend departed this life Nov. 13, 1835.” He would turn ten in February. | Implied birth February 1826. If this is the Cameron baby, the move was about June 1825, late enough for a possible pre-move July outing in 1822–24. Check New York Methodist burial and relief records. The date was a Friday as stated.
+
+## Lorenzo and the younger child
+
+The title-page genealogy identifies Lorenzo as Clarissa's son and the transcriber's third great-grandfather. The older surviving son fits the sequence on pp. 30, 32, 42 and 80–81. The younger child's death in 1835 distinguishes the two. The narrative does not identify Lorenzo by name at either birth. The title-page pedigree is editorial. Confirm the chain with independent records.
+
+A [family-history inquiry dated January 1, 1999](https://www.geocities.ws/Heartland/Flats/4865/Jan1999-1.html) proposes Lorenzo Dow Lighthall, born in Montgomery County in 1824. The date fits the estimate from p. 30. The post gives no primary source and could come from the same family research. Do not use the name of the preacher Lorenzo Dow as proof of the son's full name.
+
+## Record searches in priority order
+
+1. Steuben County estate administration, creditor claims, guardianship and land indexes from 1826 onward. Check both grantors and grantees and any surviving contracts or assignments for the Cameron farm.
+2. Jerusalem households and deeds around 1820–30. Check for a family linking a son who died in 1826, two daughters, another son and grandchildren. Test spelling variants including Light Hall and Lighthal.
+3. Methodist circuit and marriage records around Broadalbin and nearby towns for 1822. Check local court dockets for a plaintiff with surname P. and a Lighthall defendant in the Cameron period.
+
+A match on the initial alone is weak. Seek a record naming Clarissa or the children and an independent match to the date, farm, or family network. Keep contradictory evidence.

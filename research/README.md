@@ -1,0 +1,29 @@
+# Research guide
+
+- [First husband](lighthall.md) lists names, places, dates, quotations and records to check.
+- [Other accounts](sources.md) separates the family genealogy, county history and obituary from Clarissa's narrative.
+- [Religious parallels](religious-parallels.csv) records selected identifications and leads. Use the printed page and phrase together. Several passages combine sources. A match establishes shared wording, not which edition Clarissa read.
+- [KJV candidates](kjv-candidates.csv) is a much broader machine-generated concordance for the current transcription. It includes false positives and overlapping passages. It is unsuitable for calculating the proportion quoted without review.
+
+## Reproducing the concordance
+
+Run from the repository root with Python 3 and the [King James text in JSON](https://raw.githubusercontent.com/thiagobodruk/bible/master/json/en_kjv.json) downloaded locally. The comparison file used here has SHA-256 `f627b3c24a617013a4514ab24b6dd1bb305b09af237994c018f74cb9c7e71f41`. This electronic text is a search aid. Check historical editions when a difference matters.
+
+```sh
+python3 research/find_parallels.py /path/to/en_kjv.json > research/kjv-candidates.csv
+```
+
+The script strips the edition's current footnote syntax, omits headings and the editorial title page, and compares lowercase runs of English letters. The word column starts at one on each printed page. Each row extends a shared sequence of at least six tokens as far as possible within one verse and page. Punctuation and case are ignored. Apostrophes divide tokens. Different verses can match the same words. A match can span a sentence boundary. Shorter quotations, variants and paraphrases require additional work.
+
+For example, the consecutive matches to Psalm 48 on page 14 make a stronger case than the shorter parallels to other psalms. Page 31 has a recognizable paraphrase of Hebrews 13:2 even though it produces no six-word match there.
+
+## Local working files
+
+The loan PDF, family documents, scans and generated OCR stay local. The original loan PDF has a cover sheet, followed by scanned openings. PDF sheet 46 shows both 88 and 89. See [open review items](../REVIEW.md) for confirmed gaps.
+
+The local file `pages/SEARCH-OCR.txt` contains a rough Tesseract 5.3.4 English pass (single text block per image) over the 102 individual page JPEGs, excluding the composite. It is for finding passages only. Check the printed number and the original words on the image before citing them. Expect severe errors. `pages/OCR-KJV-candidates.csv` uses this raw text and the same matching rules.
+
+```sh
+python3 research/build_ocr.py
+python3 research/find_parallels.py /path/to/en_kjv.json --ocr > pages/OCR-KJV-candidates.csv
+```

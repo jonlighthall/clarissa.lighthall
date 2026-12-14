@@ -40,3 +40,18 @@ husband. Preserve evidence that challenges a proposed identification.
   account exports and unrelated edits. Keep private research out of commit messages.
 - Check the upstream branch before pushing. If it has diverged, preserve both
   histories and report the conflict. Never force-push or rewrite shared history.
+- Run Git pushes as standalone commands so a saved approval can match.
+  Use `git -C <absolute-repository-path> push origin master`, substituting
+  the output of `git rev-parse --show-toplevel`. Keep staging and commits
+  separate from pushes. For a page-only commit, use the same Git directory
+  option followed by `commit --only body.tex -m "Transcribe printed page N"`.
+
+## Search and research
+
+See [the research guide](research/README.md) for the source excerpts,
+identity evidence, religious reference register and reproducible concordance.
+Use the local OCR only to locate passages. Update the register and regenerate
+the edition concordance after each batch, keeping generated changes separate
+from page commits. The marked gaps in body.tex have temporary counter
+resets. Move notices forward when inserting pages and remove the resets once
+the intervening pagination has been accounted for.

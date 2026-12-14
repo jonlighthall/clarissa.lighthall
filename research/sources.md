@@ -1,0 +1,75 @@
+# Other accounts of Clarissa Draper Lighthall
+
+These transcriptions are separate from the autobiography so searches can distinguish speakers. Line wraps and small capitals are normalized. Source files are local to the project.
+
+## The Drapers in America
+
+Thomas Waln-Morgan Draper, *The Drapers in America* (New York, John Polhemus Printing Company, copyright 1892), p. 121, entry 1318 and selected children. PDF page 153 of `drapersinamerica00drap.pdf`.
+
+> 1318. Gideon. (1303. William, 1297. Gideon, 18. Gideon, 7. James, 2. James, 1. Thomas.) Eldest s. and child of William Draper. m. Dierus Hollister, of Vermont.
+>
+> He was called “Hatch,” having learnt harness making from a man of that name.
+> In 1795 he settled near Saratoga, Fulton Co., N. Y. In 1820 lived near Broad Albia.
+> From there he went to Akron.
+
+Selected entries under “Children”
+
+> 1323. I. Harrison, b. 1797. d. young.
+>
+> 1324. II. Harriet, b. 1799. m. Joseph Perkins.
+>
+> 1325. III. Maria, b. 1801. m. Samuel Eighma, a Methodist preacher.
+>
+> 1326. IV. Clarissa, b. 1803. m. S. Lighthall.
+>
+> 1327. V. Hiram, b. 1804. d. 1842. m. Sophia Smith.
+> Settled in New York City, and practised medicine.
+>
+> 1328. VI. Laura, b. 1806. m. Miniot Smith.
+> They settled in New Canaan, Conn.
+
+Editorial note. The PDF's text layer supplies letters obscured by comment icons in the scan of entry 1325. The index repeats the initial S. and points to p. 121. That is one source, not two independent witnesses. Clarissa gives October 24, 1801 on p. 5. The genealogy's birth years and sibling order also differ from the family chronology currently annotated in the edition.
+
+## Pioneer History of Ingham County
+
+Mrs. Franc L. Adams, compiler, *Pioneer History of Ingham County*, vol. I (1923), p. 182, paragraph following the mention of Webberville. The account is signed Dr. F. N. Turner on p. 183. PDF page 2 of `1923 Pioneer History of Ingham County.pdf`.
+
+> In a small clearing on the north side and near another hotel was a small house where lived a woman who was a familiar figure in this and surrounding country.
+> She was an educated woman, a poet, and ydu can find today in some of the old collections of books her pamphlet of poems and songs, A domestic trouble or sorrow in early life clouded her mind and made her a wanderer.
+> I can see her now with her queer home-made clothing, her pack of wool or yarn, her knit socks, traveling the highway.
+> She used to frighten the small ‘children with her abrupt ways and crazy talk, but the older people who were acquainted with her always were kind and hospitable.
+> She used to lecture in school houses and in the fields on moral and religidus subjects, and people out of curiosity would most always give her an audience, Who was she?
+> Clarrisa Lighthall, the traveling angel,
+
+Editorial note. The printed page appears to read “ydu,” “religidus” and “Clarrisa.” The mark before “children” may be noise. The later typescript on PDF page 3 differs in several places. The date 1866 appears on that sheet, outside the printed paragraph. The remark about domestic trouble does not identify an event or a husband.
+
+## Newspaper death notice
+
+Local clipping `obit.jpg`. Newspaper, issue date, village and page are absent from the crop. March 17 is the date of death reported in the notice.
+
+> DIED.
+>
+> LIGHTHALL.—At the residence of her son, Mr. F. L. Wilson, Tuesday morning March 17th, 1874, Mrs. Clarissa Lighthall, at the age of 73 years, and 5 months.
+>
+> This is the close of a somewhat remarkable life.
+> Mrs. Lighthall is well known by most people in this vicinity, as the eccentric old woman who was frequently seen on the streets carrying various bundles, and generally talking either to herself or to anyone she might meet.
+> Her face indicated that she was a woman of no ordinary natural endowments; but a few words of conversation, showed her to be the victim of some strange hallucination.
+>
+> It seems that she had an impression very early in life, that it was her duty to engage in the work of an evangelist.
+> She did not at once follow her conviction of duty, and in consequence, she often experienced great remorse of conscience for this, to her, disobedience to the “heavenly vision.”
+> She was twice married, her first husband being named Lighthall, and the second Wilson.
+>
+> While she was living with her first husband, her old convictions came upon her with such force, that she left her family and was away preaching from place to place for two years, and then returned to her family again.
+>
+> About twenty-eight years ago, she set out again, and ever since has been engaged in this strange work—often preaching the gospel in simplicity and with power, as those who have heard her testify.
+> She esteemed it her special mission to rebuke the vanity of professed christians, and preach the gospel to the poor, making proof of her love for them by many acts of kindness.
+>
+> She wrote several small books, or tracts, which she sold or distributed gratuitously.
+> This she regarded a part of her divinely appointed work.
+>
+> But in all her work, whether of preaching or writing, or ministering to the comfort of the poor, there were evident signs of estrangement of mind, but for which Mrs. Lighthall would have been accounted a woman of rare natural endowments, and of exemplary christian life.
+>
+> Her funeral was attended at the Wilson school house, Wednesday morning, and her remains buried in the cemetery in this village.
+> So the fragile body which for thirty years has had no time to rest, has found repose, and the clouds that for so long time obscured her mental vision, have cleared away.
+
+Editorial note. The second age digit appears to be 3 but is poorly printed. A birth on October 24, 1801 would make her 72 years, 4 months and 21 days old on March 17, 1874. Verify the age against another copy. The first initial of Wilson is partly marked over. The paper's claim of a two-year preaching absence during the first marriage needs separate corroboration, particularly in light of p. 32. Its characterizations are the writer's opinions.
