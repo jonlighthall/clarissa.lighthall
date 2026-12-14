@@ -6,6 +6,8 @@
 
 Page | Words or detail | Implication to test
 --- | --- | ---
+24–25 | “my sister was married to a Methodist Preacher” and “My sister and companion” | The companion moving circuits appears to be Mr. Eighmy, the sister’s husband. Clarissa calls Samuel Draper “my spiritual father” on p. 25. Compare the letter on p. 35.
+25–26 | “two or three that were offered to me for my companion” and “my beloved spouse” | The proposed companions are unnamed. The latter expression is devotional in a passage about salvation following August 1819. Compare the marriage date on p. 35.
 29 | “she that was once Clarissa Draper” and “my friend Sally Clark” | Look for adjacent Methodist membership or disciplinary entries for the two women. “S. C.” on p. 30 is a possible match.
 30 | “My babe was stillborn” and “In about a year ... another son” | Two births before the move. No given names here.
 31 | “My companion and his brother” and “my sister-in-law” at the Fourth of July outing | At least one brother. The text leaves the sister-in-law's precise relationship open. Ballston Springs and Fonda's Bush are outing destinations.

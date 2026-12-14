@@ -73,3 +73,9 @@ Local clipping `obit.jpg`. Newspaper, issue date, village and page are absent fr
 > So the fragile body which for thirty years has had no time to rest, has found repose, and the clouds that for so long time obscured her mental vision, have cleared away.
 
 Editorial note. The second age digit appears to be 3 but is poorly printed. A birth on October 24, 1801 would make her 72 years, 4 months and 21 days old on March 17, 1874. Verify the age against another copy. The first initial of Wilson is partly marked over. The paper's claim of a two-year preaching absence during the first marriage needs separate corroboration, particularly in light of p. 32. Its characterizations are the writer's opinions.
+
+## Methodist appointments
+
+The [1818 conference minutes, New York appointments](https://miumcarchives.org/files/original/cd1ee58803ebd8b401f21977b442ae05a2e73e56.pdf#page=16) list Samuel Eighmy on the Montgomery circuit and Samuel Draper as presiding elder of the Ashgrove district. Compare pp. 24–26 of the autobiography. The appointment supports the reading “Eighmy” and the identification of the preacher. The marriage and the difference between “Mary” and “Maria” still need checking against a marriage record.
+
+For the stanza on p. 21 compare Charles Wesley, [“Away my unbelieving fear”](https://www.hymnary.org/text/away_my_unbelieving_fear) and [Select Hymns (1761)](https://divinity.duke.edu/sites/default/files/documents/24_Select_Hymns_%281761%29.pdf#page=141). The autobiography opens with the plural “fears”.
