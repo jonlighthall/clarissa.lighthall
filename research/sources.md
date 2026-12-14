@@ -28,7 +28,7 @@ Selected entries under “Children”
 > 1328. VI. Laura, b. 1806. m. Miniot Smith.
 > They settled in New Canaan, Conn.
 
-Editorial note. The PDF's text layer supplies letters obscured by comment icons in the scan of entry 1325. The index repeats the initial S. and points to p. 121. That is one source, not two independent witnesses. Clarissa gives October 24, 1801 on p. 5. The genealogy's birth years and sibling order also differ from the family chronology currently annotated in the edition.
+Editorial note. Viewing PDF page 153 with annotations hidden confirms “Maria” and “Samuel Eighma” in entry 1325. The index repeats the initial S. and points to p. 121. That is one source, not two independent witnesses. Clarissa gives October 24, 1801 on p. 5. The genealogy's birth years and sibling order also differ from the family chronology currently annotated in the edition.
 
 ## Pioneer History of Ingham County
 

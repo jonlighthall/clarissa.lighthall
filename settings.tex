@@ -3,7 +3,10 @@
 \setboolean{break}{true} % set page breaks to match manuscript
 \newcounter{printpage} % manuscript page number
 \setcounter{printpage}{0}
-\newcommand{\pageno}{\addtocounter{printpage}{1}\noindent \textbf{[PAGE~\theprintpage]}}
+\newcommand{\pageno}{\addtocounter{printpage}{1}\noindent
+    \hypertarget{original-\theprintpage}{\textbf{[PAGE~\theprintpage]}}}
+% Link editorial citations to the original pagination, independent of PDF layout.
+\newcommand{\sourcepage}[1]{\ifthenelse{\boolean{mark}}{\hyperlink{original-#1}{#1}}{#1}}
 \newcommand{\pagefoot}{\textsc{page~\theprintpage}}
 \newboolean{mark}
 \setboolean{mark}{true} % set in-line manuscript page indicators

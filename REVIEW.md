@@ -6,6 +6,7 @@ This list does not certify the rest of a page as checked.
 
 | Page | Evidence | Next check |
 | --- | --- | --- |
+| 8 | The early note gives Hiram Draper’s death year as 1841. Draper, p. 121, no. 1327, gives 1842. The family register records both. | Check the date against an independent death or burial record. |
 | 16 | The apostrophe in “father s barn” is absent or lost in the scan. | Recheck the space in a clearer copy. |
 | 33 | The scan appears to read “a'though” in “cost and debt”. | Compare damaged type to other lower-case l forms. |
 | 46 | “day-star in the est” appears to lack the a of east. | Check a better impression. |
@@ -25,7 +26,7 @@ Pages 13–53, 56–89 and 92–107 have a first transcription against the image
 The 107 printed positions include the title and a confirmed blank (pp. 1–2).
 The edition accounts for all 103 available positions, including 101 pages of
 text. Four gap notices stand in for the two missing openings. Pages 1–12
-predate this transcription pass.
+and part of p. 13 predate this transcription pass.
 
 | At least one entry on the printed page | Pages | Of 107 | Of 103 available |
 | --- | ---: | ---: | ---: |

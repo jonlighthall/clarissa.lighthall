@@ -1,5 +1,8 @@
 # Research guide
 
+The [editor's note](../frontmatter/editors-note.tex), [family register](../appendices/family.tex) and [selected chronology](../appendices/chronology.tex) are part of the reader's edition.
+The files below preserve the fuller evidence, working hypotheses and unresolved leads.
+
 - [First husband](lighthall.md) lists names, places, dates, quotations and records to check.
 - [Other accounts](sources.md) separates the family genealogy, county history and obituary from Clarissa's narrative.
 - [Religious parallels](religious-parallels.csv) records selected identifications and leads. Use the printed page and phrase together. Several passages combine sources. A match establishes shared wording, not which edition Clarissa read.
@@ -20,6 +23,11 @@ For example, the consecutive matches to Psalm 48 on page 14 make a stronger case
 ## Local working files
 
 The loan PDF, family documents, scans and generated OCR stay local. The original loan PDF has a cover sheet, followed by scanned openings. PDF sheet 46 shows both 88 and 89. See [open review items](../REVIEW.md) for confirmed gaps.
+
+The 54-sheet loan PDF used for this transcription has SHA-256 `7422bb92b608d75cda537bac09417e96b11c225a6a00dcd46db97e0745222ed1`.
+The cover identifies Florida State University Interlibrary Loan Services. Sheet 2 shows the Yale Divinity Library stamp and the 1854 imprint.
+The last manual draft (commit `58ad793`) ends on p. 13 with “for Jesus was despised and spit upon.”
+Commit `26072af` completed that page and corrected several readings. Earlier pages also received individual corrections.
 
 The local file `pages/SEARCH-OCR.txt` contains a rough Tesseract 5.3.4 English pass (single text block per image) over the 102 individual page JPEGs, excluding the composite. It is for finding passages only. Check the printed number and the original words on the image before citing them. Expect severe errors. `pages/OCR-KJV-candidates.csv` uses this raw text and the same matching rules.
 
