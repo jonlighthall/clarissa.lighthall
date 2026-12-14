@@ -88,3 +88,7 @@ For the stanza on p. 21 compare Charles Wesley, [“Away my unbelieving fear”]
 
 - Page 59 gives a variant of Isaac Watts, [“A Funeral Thought”](https://hymnary.org/text/hark_from_the_tombs_a_doleful_sound), book II, hymn 63, stanza 1.
 - Pages 69 and 81 share a stanza with [*Juvenile Piety*, life of Margaret Ann Walton (1853), printed p. 60](https://print.confessional.org/archives/walton-1853-juvenile-piety-illustrated-in-the-life-of-margaret-ann-walton.pdf?raw=#page=59), hymn beginning “My Hope, my All”, stanza 5. The future in the first person becomes the third person and an account of the child’s death. The earlier print is a witness to the hymn’s circulation. Direct borrowing from this volume remains unproved.
+
+## The White Pilgrim
+
+On pp. 76–77 Clarissa describes hearing the White Pilgrim preach in New York City and subsequently hearing his funeral text. [*The Christian Annual* for 1900, biographical sketch of Joseph Thomas](https://upload.wikimedia.org/wikipedia/commons/f/f8/The_Christian_annual_for_the_year_of_our_lord_.._%28IA_christianannualf1900dayt%29.pdf#page=4) records the distinctive white clothing and the same explanation of it. The sketch dates his last tour from autumn 1834 and quotes a monument giving April 9, 1835 for his death. The window for the New York sermon assumes it was part of that tour. The place of his death need not be the place where Clarissa heard a memorial sermon.
