@@ -14,11 +14,11 @@ This list does not certify the rest of a page as checked.
 | 59–60 | The news of her eldest sister’s death apparently reached her in November 1835. The note on p. 8 gives 1834. | Verify Harriet’s death independently. |
 | 63 | Ages seven and nine on departure and a stay of two and a half years. | Check against pp. 39, 51, 81 and family records. See research/lighthall.md. |
 | 70 | “they desired him to join the temperance society” is severely faded. | Check the verb and article against a new scan. |
-| 96–107 | Available for transcription. | At p. 96 resume with “this great work”. |
+| 106 | Only the ending of “open” survives at the lower left on PDF sheet 54. Compare “open the door of our heart” on p. 102. | Check the clipped margin in another scan. |
 | 54–55 | Loan PDF sheets 29 and 30 show 52–53 and 56–57. The printed text breaks between “all for Christ, and” and “up all hopes”. | Request both printed pages from Yale. |
 | 90–91 | Loan PDF sheets 46 and 47 show 88–89 and 92–93. Page 89 is also in the JPEG set. | Request 90–91 from Yale. |
 
-Pages 13–53, 56–89 and 92–95 have a first transcription against the images. Independent proofreading remains open. Check the clipping's age and Wilson initials against an unmarked copy if one becomes available.
+Pages 13–53, 56–89 and 92–106 have a first transcription against the images. Independent proofreading remains open. Check the clipping's age and Wilson initials against an unmarked copy if one becomes available.
 
 ## Resolved readings
 
