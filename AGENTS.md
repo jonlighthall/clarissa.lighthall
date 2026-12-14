@@ -1,0 +1,42 @@
+# Working on The Life of Mrs. Clarissa Lighthall (1854)
+
+Read [Editorial practice](EDITORIAL.md) before transcribing, reviewing or annotating.
+The primary deliverable is searchable text faithful to the printed book. The central
+research question is whether any passage identifies or helps identify Clarissa's
+husband. Preserve evidence that challenges a proposed identification.
+
+## Working on a page
+
+1. Check Git status and the latest page markers in body.tex. Respect concurrent
+   edits from the author and Overleaf. Read settings.tex before changing markup.
+2. Locate the scan in pages/ by printed page number. Verify the image itself,
+   including neighboring pages for continuity. The file sequence differs from
+   printed pagination. Keep scans intact. Use temporary crops outside the repo.
+3. For a fresh reading, inspect the image before consulting earlier readings or
+   likely quotation sources. Compare letterforms elsewhere on the page. For a
+   blind check use a fresh context with no prior transcript of the target passage.
+   Never describe a second look in the same context as independent verification.
+4. Work in body.tex using existing macros. Keep one sentence per source line
+   except at page boundaries. Use blank lines for paragraphs and preserve
+   LaTeX spacing across lines. Keep the existing page marker on its own line,
+   e.g. `\markpage%% PAGE 14`. Check the adjoining text for omissions or repeats.
+5. Compare against the image line by line, including small words, punctuation,
+   names and numbers. Record unresolved readings in REVIEW.md. Distinguish
+   transcription, image check, independent review and annotation in reports.
+6. Research after transcription. Keep editorial material separable for text
+   analysis. Never treat an imported footnote or earlier suggestion as proof.
+7. Review the diff and run `git diff --check`. For TeX changes compile main.tex
+   if tooling is available and check for new errors. Report skipped checks.
+
+## Version control
+
+- Use master for routine accepted work. Use a topic branch for experimental
+  automation, broad reformatting or changes to the edition's markup.
+- Commit and push each completed printed page separately when working through
+  the book. Example subject: `Transcribe printed page 14`. Include related review
+  entries. Identify partial work and open questions accurately. Keep later
+  corrections, research and tooling in separately described commits.
+- Stage only intended changes. Exclude build products, crops, private notes,
+  account exports and unrelated edits. Keep private research out of commit messages.
+- Check the upstream branch before pushing. If it has diverged, preserve both
+  histories and report the conflict. Never force-push or rewrite shared history.
