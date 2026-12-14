@@ -8,7 +8,6 @@ This list does not certify the rest of a page as checked.
 | --- | --- | --- |
 | 16 | The apostrophe in “father s barn” is absent or lost in the scan. | Recheck the space in a clearer copy. |
 | 33 | The scan appears to read “a'though” in “cost and debt”. | Compare damaged type to other lower-case l forms. |
-| 40 | The day in July looks like 8 or possibly 5. | Check a clearer copy before treating the inferred arrival date as settled. |
 | 46 | “day-star in the est” appears to lack the a of east. | Check a better impression. |
 | 49 | “shall outer into the joys” may have damaged type for enter. | Compare an independent copy. |
 | 53 | “homisphere” appears to have an o. | Check against a better image. |
@@ -17,3 +16,7 @@ This list does not certify the rest of a page as checked.
 | 90–91 | Loan PDF sheets 46 and 47 show 88–89 and 92–93. Page 89 is also in the JPEG set. | Request 90–91 from Yale. |
 
 Pages 13–53 and 80–82 have a first transcription against the images. Independent proofreading remains open. Check the clipping's age and Wilson initials against an unmarked copy if one becomes available.
+
+## Resolved readings
+
+- Page 40, “5th of July”. The flat cap and projecting right tip resemble the two 5s in “56—58” on p. 59. The 8 has a rounded upper loop there. Ink in the upper curve on p. 40 makes the 5 look closed. June 21 is calculated from the fortnight and the year on p. 39.
