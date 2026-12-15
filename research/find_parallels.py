@@ -33,10 +33,11 @@ def edition():
     """Yield (printed page, text) pairs for the preface and narrative."""
     page = 0
     text = source_text()
-    # A note may span lines and contain a citation or italicized title.
-    text = re.sub(r"\\footnote\{(?:[^{}]|\{[^{}]*\})*\}", "", text)
-    if r"\footnote" in text:
-        raise ValueError("Unparsed footnote")
+    # Notes may span lines and contain a citation, link or italicized title.
+    note = r"\\(?:ednote|personnote|readingnote|footnote)"
+    text = re.sub(note + r"\{(?:[^{}]|\{[^{}]*\})*\}", "", text)
+    if re.search(note + r"\b", text):
+        raise ValueError("Unparsed editorial note")
     for raw in text.splitlines():
         marker = re.search(r"%%\s*PAGE (\d+)", raw)
         if marker:

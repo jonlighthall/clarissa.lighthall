@@ -1,0 +1,14 @@
+% Short labels for readers who arrive by search. Each points to the entry
+% that gives the evidence. Arguments are key, register entry and label.
+\newcommand{\defineperson}[3]{%
+  \expandafter\newcommand\csname person@#1\endcsname{\hyperref[family:#2]{#3}}}
+\defineperson{gideon}{parents}{Gideon Draper}
+\defineperson{dierus}{parents}{Dierus Hollister}
+\defineperson{harriet}{perkins}{Harriet Draper}
+\defineperson{joseph}{perkins}{Probably Joseph Perkins}
+\defineperson{maria}{maria}{Probably Maria Draper}
+\defineperson{hiram}{hiram}{Probably Hiram Draper}
+\defineperson{sophia}{hiram}{Probably Sophia Smith}
+\defineperson{laura}{laura}{Probably Laura Draper}
+\defineperson{miniot}{laura}{Probably Miniot Smith}
+\defineperson{smiths}{laura}{Probably Laura Draper and Miniot Smith}

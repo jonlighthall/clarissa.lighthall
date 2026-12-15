@@ -27,7 +27,7 @@ husband. Preserve evidence that challenges a proposed identification.
 6. Research after transcription. Keep editorial material separable for text
    analysis. Never treat an imported footnote or earlier suggestion as proof.
 7. Review the diff and run `git diff --check`. For TeX changes compile main.tex
-   if tooling is available and check for new errors. Report skipped checks.
+   and clean.tex if tooling is available and check for new errors. Report skipped checks.
 
 ## Version control
 

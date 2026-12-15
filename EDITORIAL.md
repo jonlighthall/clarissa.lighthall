@@ -17,7 +17,7 @@ itself establish who introduced a particular spelling or error.
   Document the change in Git. No printed editorial note is needed for a typing slip.
 - If the print itself appears erroneous, retain it. This general policy takes
   the place of repeated [sic] labels. Where understanding or identification
-  depends on it, give a suggested reading and evidence in a footnote.
+  depends on it, give a suggested reading and evidence in an editorial note.
 - If the image is unclear, log the passage and alternatives in REVIEW.md.
   Identify tentative words with an adjacent LaTeX comment and a visible
   editorial qualification in the draft. Use `[illegible]` for unreadable text.
@@ -32,7 +32,21 @@ and the [TEI distinction between printed and corrected readings](https://tei-c.o
 
 ## Annotations
 
-Use concise editorial footnotes. Give enough context at the first relevant
+Use `\ednote{...}` for a numbered marginal note about a specific passage.
+For recurring identifications, use `\personnote{hiram}` or another key in
+[notes/people.tex](notes/people.tex). Each italic label links to the family
+register, where the evidence and any conflicting dates belong. Qualify
+a doubtful identification even in the short label. Give page-specific
+evidence in a separate note if the identification is less certain here.
+
+Place `\readingnote{...}` immediately after a doubtful printed reading.
+Keep the proposed words in the text. The clean edition prints only a raised
+`[?]` in place of the explanation. Retain each gap notice in both editions.
+Keep editorial words inside these commands so they stay out of the searchable
+text. Do not place any of Clarissa's own references inside a note, even if the
+reference seems incorrect.
+
+Give enough context at the first relevant
 mention on each printed page for someone arriving from a search. Avoid notes
 on every pronoun. Cite evidence with stable record identifiers or bibliographic
 details and page or verse locators. Distinguish explicit facts, calculations,

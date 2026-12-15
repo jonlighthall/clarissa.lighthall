@@ -1,3 +1,20 @@
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}
+
+% Both editions use the same source. Only doubtful readings need a visible
+% signal when notes are off. Keep the proposed words outside the command.
+\newif\ifannotated
+\newcommand{\ednote}[1]{\ifannotated\footnote{#1}\fi}
+\newcommand{\readingnote}[1]{\ifannotated\footnote{#1}\else\textsuperscript{[?]}\fi}
+\newcommand{\personnote}[1]{%
+  \ifannotated
+    \ifcsname person@#1\endcsname
+      \marginnote{\textit{\csname person@#1\endcsname}}%
+    \else
+      \PackageError{edition}{Unknown person '#1'}{Check notes/people.tex}%
+    \fi
+  \fi}
+
 \usepackage{ifthen}
 \newboolean{break}
 \setboolean{break}{true} % set page breaks to match manuscript
