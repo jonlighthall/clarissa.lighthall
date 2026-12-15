@@ -11,10 +11,28 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def source_text():
+    """Read the ordered source files, without expanding editorial inputs."""
+    parts = []
+    for line in (ROOT / "body.tex").read_text(encoding="utf8").splitlines():
+        line = line.partition("%")[0].strip()
+        if not line:
+            continue
+        item = re.fullmatch(r"\\input\{([^{}]+)\}", line)
+        if not item:
+            raise ValueError(f"Unexpected body.tex entry: {line}")
+        parts.append((ROOT / (item[1] + ".tex")).read_text(encoding="utf8"))
+    text = "".join(parts)
+    pages = [int(p) for p in re.findall(r"%%\s*PAGE (\d+)", text)]
+    if pages != list(range(1, 108)):
+        raise ValueError("Expected printed pages 1 through 107, once each in order")
+    return text
+
+
 def edition():
-    """Read the current body.tex conventions, excluding the editorial title page."""
+    """Yield (printed page, text) pairs for the preface and narrative."""
     page = 0
-    text = (ROOT / "body.tex").read_text(encoding="utf8")
+    text = source_text()
     # A note may span lines and contain a citation or italicized title.
     text = re.sub(r"\\footnote\{(?:[^{}]|\{[^{}]*\})*\}", "", text)
     if r"\footnote" in text:

@@ -7,7 +7,7 @@ husband. Preserve evidence that challenges a proposed identification.
 
 ## Working on a page
 
-1. Check Git status and the latest page markers in body.tex. Respect concurrent
+1. Check Git status and the input order in body.tex. Respect concurrent
    edits from the author and Overleaf. Read settings.tex before changing markup.
 2. Locate the scan in pages/ by printed page number. Verify the image itself,
    including neighboring pages for continuity. The file sequence differs from
@@ -16,7 +16,8 @@ husband. Preserve evidence that challenges a proposed identification.
    likely quotation sources. Compare letterforms elsewhere on the page. For a
    blind check use a fresh context with no prior transcript of the target passage.
    Never describe a second look in the same context as independent verification.
-4. Work in body.tex using existing macros. Keep one sentence per source line
+4. Edit the matching source in frontmatter/ (pp. 1–4) or transcription/
+   (pp. 5–107). Keep body.tex as an ordered list of inputs. Keep one sentence per source line
    except at page boundaries. Use blank lines for paragraphs and preserve
    LaTeX spacing across lines. Keep the existing page marker on its own line,
    e.g. `\markpage%% PAGE 14`. Check the adjoining text for omissions or repeats.
@@ -44,7 +45,8 @@ husband. Preserve evidence that challenges a proposed identification.
   Use `git -C <absolute-repository-path> push origin master`, substituting
   the output of `git rev-parse --show-toplevel`. Keep staging and commits
   separate from pushes. For a page-only commit, use the same Git directory
-  option followed by `commit --only body.tex -m "Transcribe printed page N"`.
+  option and the relevant file, e.g.
+  `commit --only transcription/pp050-059.tex -m "Transcribe printed page 54"`.
 
 ## Search and research
 
@@ -52,6 +54,6 @@ See [the research guide](research/README.md) for the source excerpts,
 identity evidence, religious reference register and reproducible concordance.
 Use the local OCR only to locate passages. Update the register and regenerate
 the edition concordance after each batch, keeping generated changes separate
-from page commits. The marked gaps in body.tex have temporary counter
-resets. Move notices forward when inserting pages and remove the resets once
-the intervening pagination has been accounted for.
+from page commits. Keep one marker for every printed position.
+Replace a gap notice with the verified text under its existing marker when
+a missing page becomes available. Update REVIEW.md and the editor's note.
