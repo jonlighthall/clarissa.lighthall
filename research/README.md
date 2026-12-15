@@ -59,3 +59,44 @@ The local file `pages/SEARCH-OCR.txt` contains a rough Tesseract 5.3.4 English p
 python3 research/build_ocr.py
 python3 research/find_parallels.py /path/to/en_kjv.json --ocr > pages/OCR-KJV-candidates.csv
 ```
+
+## Checking a second reading
+
+The [clean export](export_text.py) reads the LaTeX transcription in the order
+listed in `body.tex`. It removes the editorial apparatus, expands the supported
+typography into plain text and keeps headings, page labels, gap notices and
+uncertainty markers. It never reads the OCR file. The [comparison tool](compare_readings.py)
+uses that same export in memory. It does not edit the transcription or call a model.
+
+1. Try printed pages 9, 12, 34, 70 and 85. Give a fresh reader one image and
+   the [blind prompt](blind-reading.txt) at a time. Keep the repository, OCR,
+   review log, other readings and possible quotation sources out of the session.
+   Use a fresh session per page. Record the model and version, date, image name,
+   settings and prompt separately. Preserve each first response before comparison.
+2. Save the responses in a local directory such as `build/reader-b/`, one UTF-8
+   file per printed page named `009.txt`, `012.txt` and so on. Use a different
+   directory for each reader. Run either command below from the repository root
+   after creating `build/`. The second command compares the original Tesseract
+   output on all available text pages and needs no model responses.
+
+```sh
+python3 research/compare_readings.py build/reader-b/*.txt > build/reader-b.csv
+python3 research/compare_readings.py --ocr > build/ocr-differences.csv
+```
+
+3. Use the CSV to find discrepancies in context. The token position starts at
+   one on each printed page and counts punctuation. Ignore spacing introduced
+   around punctuation by the report. The comparison ignores whitespace, so
+   check paragraph divisions, verse lines and page joins visually. Compare
+   edge fragments to the edition's convention for words split across pages.
+4. Read the image before deciding either reading is right. A third reader can
+   examine a difficult passage blind before seeing the alternatives. Record
+   the image evidence and decision in [REVIEW.md](../REVIEW.md). Keep unresolved
+   readings open. Also check samples of agreement and all names, dates,
+   numbers and references to the husband. Readers can share the same error.
+
+The summary counts the minimum insertions, deletions and substitutions between
+the two sequences of lowercase English letter runs on each page. It divides
+their sum by the number of such tokens in the edition. It omits pp. 1–2 and
+the four missing pages. This measure ignores case, punctuation and numerals.
+It measures disagreement with the working edition, which can itself be wrong.

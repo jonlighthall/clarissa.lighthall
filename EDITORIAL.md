@@ -14,7 +14,9 @@ itself establish who introduced a particular spelling or error.
   marker immediately after the word and record the exact split in a TeX comment.
   Flag ambiguous hyphens for review.
 - If the transcription differs from clear print, restore the printed reading.
-  Document the change in Git. No printed editorial note is needed for a typing slip.
+  Record the previous and restored readings by page in [REVIEW.md](REVIEW.md)
+  for independent review. Commit the log with the correction. A typing slip
+  needs no printed editorial note.
 - If the print itself appears erroneous, retain it. This general policy takes
   the place of repeated [sic] labels. Where understanding or identification
   depends on it, give a suggested reading and evidence in an editorial note.

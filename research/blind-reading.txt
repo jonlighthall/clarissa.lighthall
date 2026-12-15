@@ -1,0 +1,12 @@
+Transcribe the attached image of a single printed page. Work from what is
+visible on the page alone. Do not look up the text, consult other editions,
+supply familiar quotations from memory or correct the language.
+
+Return only the transcription in plain text. Omit running heads and the page
+number. Retain headings, paragraph breaks, verse lines, spelling, capitalization,
+punctuation, names, numbers, repeated words and apparent errors. Join prose
+lines and words divided only by line wrapping within this page. Keep actual
+hyphens. Leave fragments at the page edges as printed. Do not finish them.
+
+Place [?] immediately after a doubtful reading. Write [illegible] where you
+cannot read a word. Include no commentary, Markdown formatting or explanations.

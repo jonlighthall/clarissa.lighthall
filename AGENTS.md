@@ -22,7 +22,9 @@ husband. Preserve evidence that challenges a proposed identification.
    LaTeX spacing across lines. Keep the existing page marker on its own line,
    e.g. `\markpage%% PAGE 14`. Check the adjoining text for omissions or repeats.
 5. Compare against the image line by line, including small words, punctuation,
-   names and numbers. Record unresolved readings in REVIEW.md. Distinguish
+   names and numbers. Record unresolved readings in REVIEW.md. For each
+   restoration of the printed text, log the page, previous transcript and new
+   reading there and leave it open for independent review. Distinguish
    transcription, image check, independent review and annotation in reports.
 6. Research after transcription. Keep editorial material separable for text
    analysis. Never treat an imported footnote or earlier suggestion as proof.
