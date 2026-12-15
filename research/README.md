@@ -30,10 +30,30 @@ The loan PDF, family documents, scans and generated OCR stay local. The original
 
 The 54-sheet loan PDF used for this transcription has SHA-256 `7422bb92b608d75cda537bac09417e96b11c225a6a00dcd46db97e0745222ed1`.
 The cover identifies Florida State University Interlibrary Loan Services. Sheet 2 shows the Yale Divinity Library stamp and the 1854 imprint.
+### Preparation of the page images
+
+The editor recalls removing the page crops in a working copy of the loan PDF,
+exporting JPEGs and stacking the images as layers in Adobe Photoshop for
+alignment. A guide numbered 1 through 51 supplied line positions. The editor
+also recalls likely using rulers and guides, but the exact settings are unknown.
+The guide (`clarissa_0000_*.jpg`) is an alignment aid, excluded from the 102
+page images and from OCR. Its numbers are not printed line references.
+
+The loan PDF is the source for checking the image boundaries and order.
+The aligned JPEGs are working derivatives of the same scan. Agreement between
+them and the PDF does not constitute evidence from a second physical copy.
+Use the final number in a JPEG filename for the printed page. The preceding
+four digits give the export sequence. After checking the printed number and
+adjacent images, we renamed `clarissa_0033_Layer 34 copy.jpg` to
+`clarissa_0033_34.jpg`. The SHA-256 before and after the rename was
+`996c1c339a271ceef4f889a6c76e13df8a0aa65ae756e3115bfea0467d749344`.
+
+### Transcription and OCR
+
 The last manual draft (commit `58ad793`) ends on p. 13 with “for Jesus was despised and spit upon.”
 Commit `26072af` completed that page and corrected several readings. Earlier pages also received individual corrections.
 
-The local file `pages/SEARCH-OCR.txt` contains a rough Tesseract 5.3.4 English pass (single text block per image) over the 102 individual page JPEGs, excluding the composite. It is for finding passages only. Check the printed number and the original words on the image before citing them. Expect severe errors. `pages/OCR-KJV-candidates.csv` uses this raw text and the same matching rules.
+The local file `pages/SEARCH-OCR.txt` contains a rough Tesseract 5.3.4 English pass (single text block per image) over the 102 individual page JPEGs, excluding the alignment guide. It is for finding passages only. Check the printed number and the original words on the image before citing them. Expect severe errors. `pages/OCR-KJV-candidates.csv` uses this raw text and the same matching rules.
 
 ```sh
 python3 research/build_ocr.py
