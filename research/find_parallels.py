@@ -29,15 +29,21 @@ def source_text():
     return text
 
 
+def without_notes(text, doubtful=""):
+    """Remove editorial material, optionally marking tentative readings."""
+    # Notes may span lines and contain a citation, link or italicized title.
+    note = r"\\(ednote|personnote|readingnote|footnote)"
+    text = re.sub(note + r"\{(?:[^{}]|\{[^{}]*\})*\}",
+                  lambda m: doubtful if m[1] == "readingnote" else "", text)
+    if re.search(note + r"\b|\\marginnote\b", text):
+        raise ValueError("Unparsed editorial note")
+    return text
+
+
 def edition():
     """Yield (printed page, text) pairs for the preface and narrative."""
     page = 0
-    text = source_text()
-    # Notes may span lines and contain a citation, link or italicized title.
-    note = r"\\(?:ednote|personnote|readingnote|footnote)"
-    text = re.sub(note + r"\{(?:[^{}]|\{[^{}]*\})*\}", "", text)
-    if re.search(note + r"\b", text):
-        raise ValueError("Unparsed editorial note")
+    text = without_notes(source_text())
     for raw in text.splitlines():
         marker = re.search(r"%%\s*PAGE (\d+)", raw)
         if marker:

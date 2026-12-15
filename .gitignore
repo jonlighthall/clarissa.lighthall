@@ -1,0 +1,13 @@
+# Local editions and TeX build products
+/build/
+/main.pdf
+/clean.pdf
+/*.aux
+/*.bbl
+/*.blg
+/*.fdb_latexmk
+/*.fls
+/*.log
+/*.out
+/*.synctex.gz
+__pycache__/

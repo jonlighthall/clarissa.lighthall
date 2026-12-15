@@ -16,7 +16,11 @@ Run from the repository root with Python 3 and the [King James text in JSON](htt
 python3 research/find_parallels.py /path/to/en_kjv.json > research/kjv-candidates.csv
 ```
 
-The script strips the edition's current footnote syntax, omits headings and the editorial title page, and compares lowercase runs of English letters. The word column starts at one on each printed page. Each row extends a shared sequence of at least six tokens as far as possible within one verse and page. Punctuation and case are ignored. Apostrophes divide tokens. Different verses can match the same words. A match can span a sentence boundary. Shorter quotations, variants and paraphrases require additional work.
+The concordance and [plain text export](export_text.py) follow the inputs in
+[body.tex](../body.tex) and check for all 107 markers in order. Both remove
+editorial notes and family labels. The text export includes headings, the
+title, gap notices and `[?]` for tentative readings. The concordance omits
+those elements and compares lowercase runs of English letters. The word column starts at one on each printed page. Each row extends a shared sequence of at least six tokens as far as possible within one verse and page. Punctuation and case are ignored. Apostrophes divide tokens. Different verses can match the same words. A match can span a sentence boundary. Shorter quotations, variants and paraphrases require additional work.
 
 For example, the consecutive matches to Psalm 48 on page 14 make a stronger case than the shorter parallels to other psalms. Page 31 has a recognizable paraphrase of Hebrews 13:2 even though it produces no six-word match there.
 
