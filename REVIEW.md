@@ -21,6 +21,75 @@ This list does not certify the rest of a page as checked.
 
 Pages 13–53, 56–89 and 92–107 have a first transcription against the images. Independent proofreading remains open. Check the clipping's age and Wilson initials against an unmarked copy if one becomes available.
 
+## Restored readings awaiting independent review
+
+Each change below has been compared with the page image once in this pass.
+For a blind check, give a fresh reader only the image. Save the reading before
+showing this table. Compare the indicated words against the scan, including
+punctuation and case, then record the reviewer, date and decision in the last
+column. If the image is unclear, keep the item open and explain the alternatives.
+
+| Printed page | Earlier transcript | Reading now in the edition | Review |
+| --- | --- | --- | --- |
+| 3 | If she did not preach | if she did not preach | Open |
+| 3 | the dealing of God | the dealings of God | Open |
+| 4 | sin and unleanness | sin and uncleanness | Open |
+| 4 | the short their stay | the shorter the stay | Open |
+| 6 | went more but | went more, but | Open |
+| 6 | mile form the other | mile from the other | Open |
+| 6 | mother had no been | mother had not been | Open |
+| 6 | sinners do no consider | sinners do not consider | Open |
+| 7 | there was a scarcely | there was scarcely | Open |
+| 7 | My father build a large | My father built a large | Open |
+| 7 | for may years | for many years | Open |
+| 7 | God me em worship | God made me worship | Open |
+| 7 | because he knew that He | because He knew that He | Open |
+| 8 | grieved him much but | grieved him much, but | Open |
+| 8 | both of his sons, but | both of his sons; but | Open |
+| 8 | respected me ore | respected me more | Open |
+| 8 | other said she was | others said she was | Open |
+| 8 | any know sin | any known sin | Open |
+| 8 | if I had any ting | if I had any thing | Open |
+| 8 | Vengeance is mind | Vengeance is mine | Open |
+| 8 | would no go himself | would not go himself | Open |
+| 8 | times ad they do | times as they do | Open |
+| 8 | very angry,and | very angry, and | Open |
+| 9 | for at that present | for at the present | Open |
+| 9 | praise Hist holy | praise His holy | Open |
+| 9 | He cast down | He casts down | Open |
+| 9 | any serious thought, | any serious thoughts, | Open |
+| 9 | all the ball and | all the balls and | Open |
+| 9 | Mr. Jones conversed | Mr. James conversed | Open |
+| 9 | Young people: listen | Young people! listen | Open |
+| 9 | The store of poor | The story of poor | Open |
+| 9 | go to ball, and | go to balls, and | Open |
+| 9 | not fore me! | not for me! | Open |
+| 10 | concerned bout | concerned about | Open |
+| 10 | that i endured | that I endured | Open |
+| 10 | in my hart, | in my heart, | Open |
+| 10 | and hat me. | and hate me. | Open |
+| 10 | pear of great price | pearl of great price | Open |
+| 10 | very much in the world | very much in this world | Open |
+| 10 | world to come and make | world to come to make | Open |
+| 11 | monster, Price, | monster, Pride, | Open |
+| 11 | join the sweet anthems | join sweet anthems | Open |
+| 11 | in it inexhaustible | it is inexhaustible | Open |
+| 11 | thing God and done | thing God had done | Open |
+| 12 | she was this distressed | she was thus distressed | Open |
+| 12 | ought to have a run | ought to have run | Open |
+| 12 | when there were sent the tidings | when they were sent with the tidings | Open |
+| 12 | my eldest sister. | my eldest sister. I went with them. | Open |
+| 12 | they say by my countenance | they saw by my countenance | Open |
+| 12 | did not relive me | did not relieve me | Open |
+| 12 | the apply of an eye | the apple of an eye | Open |
+| 12 | in the room seem to awake | in the room seemed to awake | Open |
+
+Check the name on p. 9 against the letterforms on that page. The occurrence
+of “Mr. James” on p. 7 alone cannot establish the reading or the person's
+identity. On p. 12 check the sentence immediately after the departure for
+Salisbury. Preserve the printed repetitions “to the highest to the highest”
+(p. 11) and “and and” (p. 12) unless another image establishes otherwise.
+
 ## Coverage at the end of the first transcription
 
 The 107 printed positions include the title and a confirmed blank (pp. 1–2).
