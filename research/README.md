@@ -108,3 +108,33 @@ the two sequences of lowercase English letter runs on each page. It divides
 their sum by the number of such tokens in the edition. It omits pp. 1–2 and
 the four missing pages. This measure ignores case, punctuation and numerals.
 It measures disagreement with the working edition, which can itself be wrong.
+
+### Review order after the five-page pilot
+
+Aim for one additional reading of each available text page. The pilot covered
+five of 101 pages in the preface and narrative. The [review log](../REVIEW.md)
+records which passages still need attention. Keep the priorities below out of
+reader prompts so that the reader has no suggested names or readings.
+
+| Batch | Printed pages | What to check after saving the reading |
+| --- | --- | --- |
+| 1 | 32, 33, 35, 36, 39 | Both uses of Lighthall, the debt, death and marriage dates, Jerusalem, William and the in-laws. |
+| 2 | 30, 31, 42, 63, 81 | Births, the brother, farm purchase, Lorenzo, the boys' ages and the child's death. |
+| 3 | 37, 38, 40, 65, 80 | Land and creditors, the July date, the possible newspaper notice and the children's placement. |
+| 4 | 16, 46, 49, 53, 106 | Open readings involving punctuation, damaged type or a clipped line. A better image may be needed. |
+| 5 | 7, 8, 10, 11, 76 | Earlier restorations and the faded lines around the verse on p. 76. |
+| 6 | 3, 4, 5, 6, 13 | Preface, birth account and transition between the early transcription and the later pass. |
+| 7 | 47, 61, 66, 73, 77 | Check names, small words and line endings where the local OCR often differs. |
+| 8 | 50, 51, 59, 60, 79 | Recollections of the marriage, chronology of family deaths and two accounts of hearing groans. |
+
+Continue in printed order through the remaining 56 text pages. Inspect the
+title and imprint separately. Page 2 is blank and pp. 54–55 and 90–91
+await scans. See the [identity evidence](lighthall.md) for the reasons to
+review particular passages together.
+
+For a comparison of readers, give a second service the same first batch in
+a fresh session. Compare both with the same revision before making changes.
+Track omissions, silently corrected spellings, punctuation, verse layout and
+uncertainty separately. Reserve further readings for disagreements, high
+consequence details and occasional samples where readers agree. A clearer
+copy is the best next evidence when ink is missing.
