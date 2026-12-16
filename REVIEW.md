@@ -19,7 +19,7 @@ This list does not certify the rest of a page as checked.
 | 54–55 | Loan PDF sheets 29 and 30 show 52–53 and 56–57. The printed text breaks between “all for Christ, and” and “up all hopes”. | Request both printed pages from Yale. |
 | 90–91 | Loan PDF sheets 46 and 47 show 88–89 and 92–93. Page 89 is also in the JPEG set. | Request 90–91 from Yale. |
 
-Pages 13–53, 56–89 and 92–107 have a first transcription against the images. Independent proofreading remains open. Check the clipping's age and Wilson initials against an unmarked copy if one becomes available.
+Pages 13–53, 56–89 and 92–107 have a first transcription against the images. Independent proofreading remains open.
 
 ## Restored readings awaiting independent review
 
@@ -117,5 +117,7 @@ and bibliographic attributions. Pages counted are 3, 5–10, 12, 18, 22–26,
 28–48, 50–53, 57–60, 62–77, 79–82, 84–89, 93–98, 100 and 107.
 
 ## Resolved readings
+
+- [Newspaper death notice](research/sources.md#newspaper-death-notice). The unmarked front page of the *Ingham County News* for March 26, 1874, supports the existing readings “F. L. Wilson” and “73 years, and 5 months.” The discrepancy with the birth date on p. 5 remains unresolved.
 
 - Page 40, “5th of July”. The flat cap and projecting right tip resemble the two 5s in “56—58” on p. 59. The 8 has a rounded upper loop there. Ink in the upper curve on p. 40 makes the 5 look closed. June 21 is calculated from the fortnight and the year on p. 39.

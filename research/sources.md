@@ -45,7 +45,10 @@ Editorial note. The printed page appears to read “ydu,” “religidus” and 
 
 ## Newspaper death notice
 
-Local clipping `obit.jpg`. Newspaper, issue date, village and page are absent from the crop. March 17 is the date of death reported in the notice.
+“Died. Lighthall,” [*Ingham County News*, March 26, 1874](https://www.cadl.org/lhonline/ICN1874-03-26.pdf#page=1), Mason, Michigan, vol. XVI, no. 13 (whole no. 794), front page, column 4.
+In the Capital Area District Libraries scan, use the right half of PDF sheet 1, directly below “Married.”
+The masthead dates the issue. The death notice gives March 17 as the date of death.
+The transcription below comes from the local clipping `obit.jpg`.
 
 > DIED.
 >
@@ -72,7 +75,13 @@ Local clipping `obit.jpg`. Newspaper, issue date, village and page are absent fr
 > Her funeral was attended at the Wilson school house, Wednesday morning, and her remains buried in the cemetery in this village.
 > So the fragile body which for thirty years has had no time to rest, has found repose, and the clouds that for so long time obscured her mental vision, have cleared away.
 
-Editorial note. The second age digit appears to be 3 but is poorly printed. A birth on October 24, 1801 would make her 72 years, 4 months and 21 days old on March 17, 1874. Verify the age against another copy. The first initial of Wilson is partly marked over. The paper's claim of a two-year preaching absence during the first marriage needs separate corroboration, particularly in light of p. 32. Its characterizations are the writer's opinions.
+Editorial note. The unmarked newspaper image supports “F. L. Wilson” and “73 years, and 5 months.”
+The clipping and the full page reproduce the same notice. The printed age conflicts with the birth date on p. 5 of the autobiography.
+A birth on October 24, 1801 would make her 72 years, 4 months and 21 days old on March 17, 1874.
+The paper's claim of a two-year preaching absence during the first marriage needs separate corroboration, particularly in light of p. 32. Its characterizations are the writer's opinions.
+
+The notice mentions several works without titles. Turner describes a pamphlet of poems and songs in the county history (p. 182).
+These accounts give leads for a search for other writings. Neither identifies another printing of the autobiography.
 
 ## Methodist appointments
 
