@@ -14,7 +14,7 @@ This list does not certify the rest of a page as checked.
 | 53 | “homisphere” appears to have an o. | Check against a better image. |
 | 59–60 | The news of her eldest sister’s death apparently reached her in November 1835. The note on p. 8 gives 1834. | Verify Harriet’s death independently. |
 | 63 | Ages seven and nine on departure and a stay of two and a half years. | Check against pp. 39, 51, 81 and family records. See research/lighthall.md. |
-| 70 | “they desired him to join the temperance society” is severely faded. | Check the verb and article against a new scan. |
+| 70 | “they desired him to join the temperance society” is severely faded. Public Grok reads “join a temperance society”. | Check the verb and article against a new scan. |
 | 106 | Only the ending of “open” survives at the lower left on PDF sheet 54. Compare “open the door of our heart” on p. 102. | Check the clipped margin in another scan. |
 | 54–55 | Loan PDF sheets 29 and 30 show 52–53 and 56–57. The printed text breaks between “all for Christ, and” and “up all hopes”. | Request both printed pages from Yale. |
 | 90–91 | Loan PDF sheets 46 and 47 show 88–89 and 92–93. Page 89 is also in the JPEG set. | Request 90–91 from Yale. |
@@ -86,6 +86,10 @@ column. If the image is unclear, keep the item open and explain the alternatives
 | 12 | did not relive me | did not relieve me | Open |
 | 12 | the apply of an eye | the apple of an eye | Open |
 | 12 | in the room seem to awake | in the room seemed to awake | Open |
+| 34 | to Almighty God for him, but | to Almighty God for him; but | Open |
+| 70 | God told me to go, I feared | God told me to go; I feared | Open |
+| 70 | as I lived then, it would | as I lived then; it would | Open |
+| 70 | one of these young men | one of those young men | Open |
 
 Check the name on p. 9 against the letterforms on that page. The occurrence
 of “Mr. James” on p. 7 alone cannot establish the reading or the person's
@@ -122,6 +126,29 @@ visible between “day” and “night”. The remaining differences favor the e
 The print has “Ahimaz” with one a after m, a period after “inexperienced”
 and a dotted i in “dispair”. Grok gave “Ahimaaz”, a comma and “despair”.
 The restorations remain open for independent review.
+
+### Public Grok comparison, December 16, 2026
+
+The editor supplied a chat response identifying itself as Grok 4.5. It
+covered pp. 9, 12, 34 and 70 and reported that it could not access 085.jpg.
+The exact build and access to previous readings are unknown. The pasted
+text runs together verse lines on pp. 9 and 34.
+
+Compared with `de6ec1d`, p. 9 agrees throughout apart from spacing and
+quotation mark style. Page 12 repeats the earlier Grok readings “Ahimaaz”,
+the comma after “inexperienced” and “despair”. Retain the printed forms
+discussed above. Both readings preserve “and and”.
+
+On p. 34 the scan shows a dot above the comma after “him”. Retain “werds”
+in “These werds often” where the second letter resembles the e in “These”.
+Grok gives “words”. Its “Doc-” at the foot of the page continues as “tor”
+on p. 35. The edition joins the word on p. 34.
+
+On p. 70 the marks after “go” and “then” each have a distinct upper dot.
+The third letter in “those young men” has a closed oval, unlike the e in
+“these things” earlier on the page. Compare loan PDF sheet 37. The faded
+article before “temperance society” remains tentative. All four restorations
+above await independent review.
 
 ## Coverage at the end of the first transcription
 
