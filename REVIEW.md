@@ -78,6 +78,7 @@ column. If the image is unclear, keep the item open and explain the alternatives
 | 11 | in it inexhaustible | it is inexhaustible | Open |
 | 11 | thing God and done | thing God had done | Open |
 | 12 | she was this distressed | she was thus distressed | Open |
+| 12 | no rest day or night | no rest day nor night | Open |
 | 12 | ought to have a run | ought to have run | Open |
 | 12 | when there were sent the tidings | when they were sent with the tidings | Open |
 | 12 | my eldest sister. | my eldest sister. I went with them. | Open |
@@ -106,6 +107,21 @@ It lacks the distinct descending tail of the comma after “groaned”.
 Recheck that mark in particular. After the two restorations, the texts
 agree when whitespace, line-ending backslashes and double-quote style
 are normalized.
+
+### Page 12 comparison, December 16, 2026
+
+The editor supplied a Grok reading made with the original single-page prompt
+(`5b78bf9`). The model version and session context are unknown. It agrees
+with all eight page 12 restorations in `944e620`, including “I went with them.”
+It also retains “and and” after “Soldier of the Cross”.
+
+Compared with `b1f524d`, the reading differed at three words and one
+punctuation mark, apart from quotation mark and apostrophe style. The JPEG
+and the loan PDF (sheet 8) show the same scan. The initial n of “nor” is
+visible between “day” and “night”. The remaining differences favor the edition.
+The print has “Ahimaz” with one a after m, a period after “inexperienced”
+and a dotted i in “dispair”. Grok gave “Ahimaaz”, a comma and “despair”.
+The restorations remain open for independent review.
 
 ## Coverage at the end of the first transcription
 
