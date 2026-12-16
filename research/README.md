@@ -68,13 +68,21 @@ typography into plain text and keeps headings, page labels, gap notices and
 uncertainty markers. It never reads the OCR file. The [comparison tool](compare_readings.py)
 uses that same export in memory. It does not edit the transcription or call a model.
 
-1. Try printed pages 9, 12, 34, 70 and 85. Give a fresh reader one image and
-   the [blind prompt](blind-reading.txt) at a time. Keep the repository, OCR,
-   review log, other readings and possible quotation sources out of the session.
-   Use a fresh session per page. Record the model and version, date, image name,
-   settings and prompt separately. Preserve each first response before comparison.
-2. Save the responses in a local directory such as `build/reader-b/`, one UTF-8
-   file per printed page named `009.txt`, `012.txt` and so on. Use a different
+1. Try printed pages 9, 12, 34, 70 and 85. Use a fresh session per page for
+   the strongest separation. For a batch, attach the numbered images together
+   in a fresh session and list the expected filenames above the
+   [blind prompt](blind-reading.txt). Record which pages shared a session.
+   Keep the repository, OCR, review log, other readings and possible quotation
+   sources out of the session. Record the model and version, date, image names,
+   settings and prompt separately.
+2. Preserve each first response. Check for a complete transcription of every
+   requested page, including its last line. Save one UTF-8 text file per image
+   in a local directory such as `build/reader-b/`, keeping the three-digit page
+   number (`012.jpg` becomes `012.txt`). If the reader replies in chat, keep
+   the full reply separately and copy the text between each pair of
+   `[PAGE 012]` and `[END PAGE 012]` labels into its own file. Exclude the
+   labels from comparison. Retry missing or truncated pages individually.
+   The comparison tool checks only the files supplied to it. Use a different
    directory for each reader. Run either command below from the repository root
    after creating `build/`. The second command compares the original Tesseract
    output on all available text pages and needs no model responses.

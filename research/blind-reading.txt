@@ -1,12 +1,28 @@
-Transcribe the attached image of a single printed page. Work from what is
-visible on the page alone. Do not look up the text, consult other editions,
-supply familiar quotations from memory or correct the language.
+Transcribe EVERY attached page image, in ascending filename order. Complete
+each page before moving to the next. Continue through the last image without
+waiting for confirmation. If any expected image is missing or inaccessible,
+identify it by filename and continue with the images you can read.
 
-Return only the transcription in plain text. Omit running heads and the page
-number. Retain headings, paragraph breaks, verse lines, spelling, capitalization,
-punctuation, names, numbers, repeated words and apparent errors. Join prose
-lines and words divided only by line wrapping within this page. Keep actual
-hyphens. Leave fragments at the page edges as printed. Do not finish them.
+Use only the print visible in each image. Read each page independently.
+Do not search for the text, consult other editions, supply familiar quotations
+from memory, correct the language or use another page to finish a fragment.
 
-Place [?] immediately after a doubtful reading. Write [illegible] where you
-cannot read a word. Include no commentary, Markdown formatting or explanations.
+Preserve headings, paragraphs, verse lines, spelling, capitalization,
+punctuation, names, numbers, repeated words and apparent errors. Omit running
+heads and printed page numbers. Join prose lines and words divided only by
+line wrapping within a page. Keep lexical hyphens and leave fragments at page
+edges as printed. Mark doubtful readings with [?] immediately after the word.
+Use [illegible] for a word you cannot read.
+
+Create one downloadable UTF-8 plain-text file per image. Keep the filename
+and change only the extension, so 012.jpg becomes 012.txt. Put only that
+page's transcription in each file. Use actual line breaks for verse. Do not
+add backslashes, Markdown formatting, code fences, notes or explanations.
+
+If you cannot create files, return ALL pages in one plain-text reply. Put
+[PAGE 012] on a line before the text from 012.jpg and [END PAGE 012] on a
+line after it. Use each image's own three-digit number in both labels.
+Use these labels only in chat, never inside the downloadable files.
+
+Before finishing, check that each attached image has exactly one complete
+transcription, including the last visible line. Do not invent missing text.
