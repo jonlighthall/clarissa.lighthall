@@ -64,6 +64,8 @@ column. If the image is unclear, keep the item open and explain the alternatives
 | 9 | The store of poor | The story of poor | Open |
 | 9 | go to ball, and | go to balls, and | Open |
 | 9 | not fore me! | not for me! | Open |
+| 9 | both my eldest sisters | both of my eldest sisters | Open |
+| 9 | she groaned, she cried, | she groaned, she cried. | Open |
 | 10 | concerned bout | concerned about | Open |
 | 10 | that i endured | that I endured | Open |
 | 10 | in my hart, | in my heart, | Open |
@@ -89,6 +91,21 @@ of “Mr. James” on p. 7 alone cannot establish the reading or the person's
 identity. On p. 12 check the sentence immediately after the departure for
 Salisbury. Preserve the printed repetitions “to the highest to the highest”
 (p. 11) and “and and” (p. 12) unless another image establishes otherwise.
+
+### Page 9 comparison, December 16, 2026
+
+The editor supplied a Gemini Enterprise reading. The exact model, settings
+and access to prior readings are unknown. It agrees with all ten page 9
+restorations from `944e620`. These remain open for a documented blind check.
+
+Two further differences from `d81ccbc` were checked against the JPEG and
+the same scan on loan PDF sheet 6. The word “of” is visible between “both”
+and “my” in the sentence about Tobias Spicer. In “Poor Polly's Fate” the
+mark after “cried” resembles the period after “died” on the following line.
+It lacks the distinct descending tail of the comma after “groaned”.
+Recheck that mark in particular. After the two restorations, the texts
+agree when whitespace, line-ending backslashes and double-quote style
+are normalized.
 
 ## Coverage at the end of the first transcription
 
