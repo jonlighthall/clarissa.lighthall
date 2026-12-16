@@ -14,7 +14,8 @@ This list does not certify the rest of a page as checked.
 | 53 | “homisphere” appears to have an o. | Check against a better image. |
 | 59–60 | The news of her eldest sister’s death apparently reached her in November 1835. The note on p. 8 gives 1834. | Verify Harriet’s death independently. |
 | 63 | Ages seven and nine on departure and a stay of two and a half years. | Check against pp. 39, 51, 81 and family records. See research/lighthall.md. |
-| 70 | “they desired him to join the temperance society” is severely faded. Public Grok reads “join a temperance society”. | Check the verb and article against a new scan. |
+| 70 | “they desired him to join the temperance society” is severely faded. Public Grok reads “join a temperance society”. Perplexity reads “the” and flags “desired”. | Check the verb and article against a new scan. |
+| 85 | A small detached mark below the dot after “my case was desperate” could be a comma tail. | Compare the end of stanza six with a clearer copy. |
 | 106 | Only the ending of “open” survives at the lower left on PDF sheet 54. Compare “open the door of our heart” on p. 102. | Check the clipped margin in another scan. |
 | 54–55 | Loan PDF sheets 29 and 30 show 52–53 and 56–57. The printed text breaks between “all for Christ, and” and “up all hopes”. | Request both printed pages from Yale. |
 | 90–91 | Loan PDF sheets 46 and 47 show 88–89 and 92–93. Page 89 is also in the JPEG set. | Request 90–91 from Yale. |
@@ -149,6 +150,34 @@ The third letter in “those young men” has a closed oval, unlike the e in
 “these things” earlier on the page. Compare loan PDF sheet 37. The faded
 article before “temperance society” remains tentative. All four restorations
 above await independent review.
+
+### Perplexity comparison, December 16, 2026
+
+The editor supplied five text files from one Perplexity session. The service
+reported receiving the five images and the batch prompt and making no second
+pass. The underlying model and version are unknown. Shared sources of error
+between services are possible.
+
+Compared with `0ec80f5`, the five files differ by three word edits in 3,780
+edition words under the [comparison tool's rules](research/README.md#checking-a-second-reading).
+One is the split “Doc-” on p. 34. On the four pages also returned by public
+Grok, the counts are three for Perplexity and five for Grok in 3,130 words.
+The edition already incorporates earlier image checks prompted by other
+readers. These counts measure disagreement only.
+
+- Page 9 agrees apart from quotation style and spacing. The verse lines survive.
+- Page 12 preserves “and and” and “Ahimaz”. Both Perplexity and Grok give
+  “despair” and a comma after “inexperienced”. The scan supports “dispair”
+  and a period. Both readers also give “words” for “werds” on p. 34.
+- Pages 34 and 70 agree with all four restorations prompted by public Grok.
+  The article on p. 70 remains uncertain.
+- Page 85 has all thirteen stanzas of “Sick Bed Reflection” and all five of
+  “The Beautiful Valley” in column order, including the centered final
+  stanzas. Perplexity gives a comma after “desperate”. On loan PDF sheet 44
+  the mark has a gap where the commas after “indulged” and “amazement” have
+  continuous tails. Keep the period provisionally and flag it in both editions.
+
+These comparisons leave the independent review items open.
 
 ## Coverage at the end of the first transcription
 
